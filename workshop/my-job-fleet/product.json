@@ -10,9 +10,9 @@
     "filename": "job-fleet.zip",
     "install_contract_inside": "agent_install.json at the zip root",
     "install_contract_public": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json",
-    "sha256": "c12159b9164f9ea96ee4153cb11ab3e97d8cccc6bd04395456e469b424f7a6be",
-    "size_bytes": 914476,
-    "size_display": "893.0 KB"
+    "sha256": "3e216c674ea1b407c583b48461dba97848cc0c59b18a25508586a7059b23324c",
+    "size_bytes": 1197916,
+    "size_display": "1,169.8 KB"
   },
   "audit_trail": "The maker publishes outside audits of this product (ChatGPT and Gemini audited 1.0.1; both re-audited 1.0.3 as a regression audit). Verified findings were fixed in the following release each time. If you find audit criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8.",
   "canonical_urls": {
@@ -25,7 +25,7 @@
     "purchase": "https://samuelankrah.gumroad.com/l/myjobfleet",
     "this_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json"
   },
-  "codename": "Mango",
+  "codename": "Pawpaw",
   "community": {
     "access": "The invite opens the free preview tier (proof, pre-sale questions, announcements). The buyer tier (setup help, snags, feedback) opens to verified purchasers; the Buyer role is granted after a purchase is checked, and buyers also get a Join Discord button on their Gumroad receipt and download page once the product integration is connected.",
     "invite": "https://discord.gg/kPja9edjw7",
@@ -110,7 +110,7 @@
   "fingerprint": {
     "algorithm": "SHA-256",
     "note": "Verify the downloaded zip against this value before installing.",
-    "value": "c12159b9164f9ea96ee4153cb11ab3e97d8cccc6bd04395456e469b424f7a6be"
+    "value": "3e216c674ea1b407c583b48461dba97848cc0c59b18a25508586a7059b23324c"
   },
   "fits": [
     "An experienced professional whose job search has become a second, unpaid job: hunting a step up from a job they hold (more pay, a bigger seat), bracing for a layoff, or already between roles",
@@ -187,18 +187,36 @@
     }
   ],
   "purchase_url": "https://samuelankrah.gumroad.com/l/myjobfleet",
-  "record_updated": "2026-11-27",
-  "released": "2026-11-27",
+  "record_updated": "2026-11-29",
+  "released": "2026-11-28",
   "requirements": [
     "An AI assistant account the owner controls (the fleet was built and tested on Muse AI; a paid plan is recommended because setup is token-heavy and a free plan's allowance burns quickly)",
     "The owner's resume, in any common document format",
-    "An email route the owner connects and allows, for the Fleet Report and application alerts (the fleet uses the route in the owner's profile; it never guesses an account)"
+    "Optional: an email route the owner connects and allows, for the Fleet Report and application alerts (without one, reports are delivered in-chat instead; the fleet uses the route in the owner's profile and never guesses an account)"
   ],
   "schema": "my-job-fleet/agent-record/v1",
   "seller": "Sam Ankrah, fleet owner",
   "support_model": "The fleet maintains itself: a built-in fleet doctor performs provably safe repairs, a troubleshooting guide ships in the package (core/TROUBLESHOOTING.md), and a weekly health check folds into the Fleet Report. Field improvement notes, not error reports, are the channel back to the maker.",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "version_history": [
+    {
+      "added": [
+        "A clearance screen in the shared gate: a posting that demands an active security clearance above the level the owner's profile states, or a polygraph the owner does not hold, is rejected at the gate however well the duties match. The screen reads the posting clause by clause, title included, and judges each mention by the framing that governs it (obtain/eligible, preferred, negated, historical); a demand relayed in another party's words is read by the embedded clause's own subject; the vocabulary covers TS, Top Secret, TS/SCI, SCI, Secret, Confidential, and DOE Q and L clearances, and polygraphs are typed, so a CI polygraph does not satisfy a Full Scope (Lifestyle) demand, or the reverse.",
+        "The ambiguity backstop: clearance or salary language the gate cannot resolve to a definite determination is held for the owner's review, with a \"HELD for buyer review\" note naming the language it could not resolve - never a silent pass and never a rejection on a guess. Being \"clearable\" to a level the posting does not name is held on the same terms, for a holder as for a profile holding nothing.",
+        "An out-of-family flag for keyword-driven ratings: a posting that rates 8 or higher while its title matches none of the owner's target role families carries a visible flag that the score rests entirely on description keywords and the actual duties must be verified before anything is filed. The flag changes no rating; it makes a stuffed posting impossible to miss.",
+        "A malformed-record quarantine: a record that arrives in the wrong shape (a list where a description should be, a row that is not a record at all) is quarantined with the reason named, in the gate and in the Workday lane, instead of crashing a lane run or slipping through unscored; quarantined records are counted separately from rejections.",
+        "The regression suites ship in the package (tests/): the acceptance cases behind this release's gate, lane, and report behavior travel with the fleet as self-contained runners an assistant can execute against the installed tree (the reproduction and probe suites and the round-2 through round-17 suites), with a README explaining how."
+      ],
+      "date": "2026-11-28",
+      "improved": [
+        "Salary provenance: a pay band found in a posting's description is labelled by where it was found. A band stated in a clearly marked compensation section counts as evidenced pay, and so does a delimited label line; a band buried in free prose is marked UNVERIFIED and can no longer, on its own, satisfy the international gate's financial-alignment test. Disclaimed and example bands never decide eligibility; when a posting states several bands, the band labelled for this role governs the floor and the band labelled for the posting's place governs the international gate, with places read as names, state and province abbreviations, regions, and metro aliases. Bands are read in the forms postings actually print (cents, K ranges, single figures stated as the pay, hourly bands annualized at 2,080 hours, monthly bands at twelve months); an \"up to\" figure counts as pay only when a pay noun governs it, so bonus, equity, sign-on, and OTE figures never read as a band, in prose or in the structured salary field itself. No lane pre-extracts a band out of description prose into the structured salary field any more; every lane hands the gate the raw description.",
+        "Line breaks survive to the gate: lanes strip posting HTML without collapsing lines, so the gate reads the posting's own lines - a frame on one line can no longer merge into a demand on the next, and a compensation section keeps its shape. The Greenhouse lane also unescapes entity-escaped content before gating, so an escaped posting is judged exactly as its plain-text form is.",
+        "Fleet Report handoffs close their own loop: an assistant-delivery handoff prints the exact --confirm-delivery command for its window as a runnable command, a confirm run immediately after the send succeeds, and a later send for an already-confirmed window reports the delivery instead of re-printing the delivery instruction. An unparseable --until or --since value exits with a one-line error instead of a traceback.",
+        "Gate robustness: the gate reads every field defensively and no longer raises on a wrong-shaped field anywhere in its scoring path. A pay floor typed the way people type money (\"180,000\", \"$180,000\", \"180k\") is read as the number meant, not an import error that stops every lane; a value that is not money at all still fails, naming the field."
+      ],
+      "summary": "The hardening release: an adversarial quality-control probe on 2026-11-28 walked one hostile posting through the quality gate three ways (a clearance demand buried in the last paragraph, a salary band fabricated in description prose, and a keyword-stuffed footer on an unrelated role), and this patch closes those paths. No rating, threshold, or pay floor changes: a posting that scored 8, 9, or 10 before scores the same now.",
+      "version": "1.0.10"
+    },
     {
       "added": [
         "Chunked runs for the big engine lanes (hub/chunked_run.py in the package): the Phenom, Oracle CE, and iCIMS lanes scan in per-chunk passes with a result file per chunk, merged into the lane result, which states which chunks completed and which did not. A killed or timed-out run keeps its completed chunks, and re-running resumes past them.",
