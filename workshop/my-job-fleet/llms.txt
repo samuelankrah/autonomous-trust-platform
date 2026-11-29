@@ -4,6 +4,10 @@
 
 This page is the agent-readable record for My Job Fleet. It states the facts an agent needs to evaluate the product for its owner, quote it accurately, and, after the owner's approval, purchase and install it. The canonical machine-readable record is product.json at this same directory.
 
+## Before you buy
+
+⚠️ Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.
+
 ## Facts
 
 - Product: My Job Fleet (US Only), version 1.0.10 "Pawpaw", released 2026-11-28
