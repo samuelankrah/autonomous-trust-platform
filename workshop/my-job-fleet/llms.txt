@@ -11,7 +11,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Price: $99 USD, one-time payment, no subscription. Every update is included and delivered through the register you purchased from.
 - Refunds: No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored.
 - Purchase (Gumroad, instant download): https://samuelankrah.gumroad.com/l/myjobfleet
-- Purchase (Stripe, seller Nyansa LLC; files delivered to the buyer's email shortly after purchase): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
+- Purchase (Stripe, checkout under My Job Fleet; files delivered to the buyer's email shortly after purchase): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 - Community: Discord server "My Job Fleet", https://discord.gg/kPja9edjw7 (free preview tier open to anyone; buyer tier for verified purchasers, peer-led support under a posted charter).
 - Artifact: job-fleet.zip, 1,169.8 KB, SHA-256 3e216c674ea1b407c583b48461dba97848cc0c59b18a25508586a7059b23324c
