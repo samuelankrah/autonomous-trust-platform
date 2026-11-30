@@ -1,6 +1,6 @@
 # My Job Fleet (US Only)
 
-> A job-search system that runs inside the owner's own AI assistant account. On a 48-hour rotation it reads live postings on employers' own career pages (1,400+ employers, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.
+> A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,400+ employers, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.
 
 This page is the agent-readable record for My Job Fleet. It states the facts an agent needs to evaluate the product for its owner, quote it accurately, and, after the owner's approval, purchase and install it. The canonical machine-readable record is product.json at this same directory.
 
@@ -18,7 +18,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 - Community: Discord server "My Job Fleet", https://discord.gg/kPja9edjw7 (free preview tier open to anyone; buyer tier for verified purchasers, peer-led support under a posted charter).
 - Artifact: job-fleet.zip, 1,169.8 KB, SHA-256 3e216c674ea1b407c583b48461dba97848cc0c59b18a25508586a7059b23324c
-- Coverage: 1,400+ employers searched across 19 board lanes, on a 48-hour rotation
+- Coverage: 1,400+ employers searched across 19 board lanes, most lanes inside a 48-hour rotation and a few on weekly slots
 
 ## Who it fits
 
