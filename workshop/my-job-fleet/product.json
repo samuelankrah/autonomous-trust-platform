@@ -15,7 +15,7 @@
     "size_display": "1,169.8 KB"
   },
   "audit_trail": "The maker publishes outside audits of this product (ChatGPT and Gemini audited 1.0.1; both re-audited 1.0.3 as a regression audit). Verified findings were fixed in the following release each time. If you find audit criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8.",
-  "before_you_buy": "⚠️ Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
+  "before_you_buy": "\u26a0\ufe0f Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
   "canonical_urls": {
     "community": "https://discord.gg/kPja9edjw7",
     "install_contract": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json",
@@ -149,7 +149,7 @@
     "data": "The fleet runs on the owner's own machine, inside the owner's own assistant account; the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
     "deployment": "Runs inside the owner's own AI assistant account, on the owner's own machine and files. There is no seller-side cloud and no hosted dashboard.",
     "pricing_model": "One-time payment of $99. No subscription, no per-application quota, no credits that expire.",
-    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward."
+    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current."
   },
   "operation": {
     "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application",
@@ -168,7 +168,7 @@
     "currency": "USD",
     "refunds": "No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored.",
     "type": "one-time payment, no subscription",
-    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from."
+    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current."
   },
   "product": "My Job Fleet (US Only)",
   "proof": {
@@ -189,7 +189,7 @@
     }
   ],
   "purchase_url": "https://samuelankrah.gumroad.com/l/myjobfleet",
-  "record_updated": "2026-11-29",
+  "record_updated": "2026-11-30",
   "released": "2026-11-28",
   "requirements": [
     "An AI assistant account the owner controls (the fleet was built and tested on Muse AI; a paid plan is recommended because setup is token-heavy and a free plan's allowance burns quickly)",

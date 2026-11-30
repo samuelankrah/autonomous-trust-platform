@@ -12,7 +12,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 - Product: My Job Fleet (US Only), version 1.0.10 "Pawpaw", released 2026-11-28
 - Seller: Sam Ankrah, fleet owner
-- Price: $99 USD, one-time payment, no subscription. Every update is included and delivered through the register you purchased from.
+- Price: $99 USD, one-time payment, no subscription. Every update is included and delivered through the register you purchased from. Stripe buyers' delivery link always holds the current version; release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed; Discord is optional and never required to stay current.
 - Refunds: No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored.
 - Purchase (Gumroad, instant download): https://samuelankrah.gumroad.com/l/myjobfleet
 - Purchase (Stripe, checkout under My Job Fleet; files delivered to the buyer's email shortly after purchase): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
