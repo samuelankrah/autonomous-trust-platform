@@ -25,6 +25,7 @@
     "proof_page": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html",
     "proof_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json",
     "purchase": "https://samuelankrah.gumroad.com/l/myjobfleet",
+    "repository": "https://github.com/samuelankrah/autonomous-trust-platform",
     "this_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json"
   },
   "codename": "Pawpaw",
@@ -132,6 +133,8 @@
     "access": "Public, read-only, no authentication, no data collected.",
     "endpoint": "https://my-job-fleet-mcp.vercel.app/mcp",
     "purpose": "Connect an assistant to this endpoint as a custom MCP connector to evaluate the product from its own record: facts, a fit check against its stated limits, version and fingerprint verification, version history, the install contract, and the purchase link. The server sells and delivers nothing; purchase stays at the seller's registers (Gumroad or Stripe) and requires the owner's approval.",
+    "registry_name": "io.github.samuelankrah/my-job-fleet",
+    "repository": "https://github.com/samuelankrah/autonomous-trust-platform",
     "tools": [
       "get_product_facts",
       "check_fit",
