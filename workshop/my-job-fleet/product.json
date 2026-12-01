@@ -10,9 +10,9 @@
     "filename": "job-fleet.zip",
     "install_contract_inside": "agent_install.json at the zip root",
     "install_contract_public": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json",
-    "sha256": "3e216c674ea1b407c583b48461dba97848cc0c59b18a25508586a7059b23324c",
-    "size_bytes": 1197916,
-    "size_display": "1,169.8 KB"
+    "sha256": "c802bdb4aaabb6c5bfb4516c708984dd23ac97c6dcad327ccfb5e9850133945e",
+    "size_bytes": 1794333,
+    "size_display": "1,752.3 KB"
   },
   "audit_trail": "The maker publishes outside audits of this product (ChatGPT and Gemini audited 1.0.1; both re-audited 1.0.3 as a regression audit). Verified findings were fixed in the following release each time. If you find audit criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8.",
   "before_you_buy": "\u26a0\ufe0f Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
@@ -28,7 +28,7 @@
     "repository": "https://github.com/samuelankrah/autonomous-trust-platform",
     "this_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json"
   },
-  "codename": "Pawpaw",
+  "codename": "Plantain",
   "community": {
     "access": "The invite opens the free preview tier (proof, pre-sale questions, announcements). The buyer tier (setup help, snags, feedback) opens to verified purchasers; the Buyer role is granted after a purchase is checked, and buyers also get a Join Discord button on their Gumroad receipt and download page once the product integration is connected.",
     "invite": "https://discord.gg/kPja9edjw7",
@@ -113,7 +113,7 @@
   "fingerprint": {
     "algorithm": "SHA-256",
     "note": "Verify the downloaded zip against this value before installing.",
-    "value": "3e216c674ea1b407c583b48461dba97848cc0c59b18a25508586a7059b23324c"
+    "value": "c802bdb4aaabb6c5bfb4516c708984dd23ac97c6dcad327ccfb5e9850133945e"
   },
   "fits": [
     "An experienced professional whose job search has become a second, unpaid job: hunting a step up from a job they hold (more pay, a bigger seat), bracing for a layoff, or already between roles",
@@ -192,8 +192,8 @@
     }
   ],
   "purchase_url": "https://samuelankrah.gumroad.com/l/myjobfleet",
-  "record_updated": "2026-11-30",
-  "released": "2026-11-28",
+  "record_updated": "2026-12-01",
+  "released": "2026-12-01",
   "requirements": [
     "An AI assistant account the owner controls (the fleet was built and tested on Muse AI; a paid plan is recommended because setup is token-heavy and a free plan's allowance burns quickly)",
     "The owner's resume, in any common document format",
@@ -202,8 +202,27 @@
   "schema": "my-job-fleet/agent-record/v1",
   "seller": "Sam Ankrah, fleet owner",
   "support_model": "The fleet maintains itself: a built-in fleet doctor performs provably safe repairs, a troubleshooting guide ships in the package (core/TROUBLESHOOTING.md), and a weekly health check folds into the Fleet Report. Field improvement notes, not error reports, are the channel back to the maker.",
-  "version": "1.0.10",
+  "version": "2.0.0",
   "version_history": [
+    {
+      "added": [
+        "One state store (fleet.db) and a profile in place of code edits; all nineteen lanes run on the vendored, SHA-checked 1.0.10 engines with exactly 1.0.10's selection and its byte-unchanged gate",
+        "The Fleet Report from fleet.db: verdict first, honest zeros, per-number provenance, immutable per-cycle report artifacts, delivery bound to the artifact sent",
+        "The outcome matcher with sender scope and confirmation-gated apply: unconfirmed sender domains create held proposals and never move an application",
+        "The navigation allowlist (fleet allowlist --check and --why) built only from the employer registry and the fleet's own code",
+        "The NR-1 pack: public employer index, compatibility matrix, and evidence pack bound to the package fingerprint",
+        "Single-use approval binding: an approval authorizes one submission of one prepared application"
+      ],
+      "date": "2026-12-01",
+      "improved": [
+        "The registry reconciles on every sync: removals retire a board and revoke its hosts, edits take effect, and a sync against an unchanged registry writes nothing",
+        "A board disabled locally is never revived by a sync; only a board the registry itself disabled returns when the registry re-enables it",
+        "Delivery is fail-closed: an interrupted or uncertain send is never retried automatically and is resolved explicitly",
+        "Every 2.0 ship-gate finding from the outside audits is closed with a permanent regression test"
+      ],
+      "summary": "The 2.0 release: a new core, one state store (fleet.db) and a profile in place of code edits, running all nineteen lanes on the vendored, SHA-checked 1.0.10 engines with exactly 1.0.10's selection and its byte-unchanged gate, plus the product layer: the Fleet Report from fleet.db, delivery, the outcome matcher, the companion, and approval binding. The 1.0.x migrator and the setup rewrite are not part of 2.0.0.",
+      "version": "2.0.0"
+    },
     {
       "added": [
         "A clearance screen in the shared gate: a posting that demands an active security clearance above the level the owner's profile states, or a polygraph the owner does not hold, is rejected at the gate however well the duties match. The screen reads the posting clause by clause, title included, and judges each mention by the framing that governs it (obtain/eligible, preferred, negated, historical); a demand relayed in another party's words is read by the embedded clause's own subject; the vocabulary covers TS, Top Secret, TS/SCI, SCI, Secret, Confidential, and DOE Q and L clearances, and polygraphs are typed, so a CI polygraph does not satisfy a Full Scope (Lifestyle) demand, or the reverse.",

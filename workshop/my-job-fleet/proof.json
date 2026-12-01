@@ -63,7 +63,7 @@
  "product_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json",
  "proof_pack_url": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html",
  "purpose": "Corroboration for the product record at product.json: two real testers' runs with their outcomes, their verbatim testimonials, and the outside audit history. These are dated records of what happened, not promises of what a buyer's fleet will do. A buyer's numbers depend on their own resume and market.",
- "record_updated": "2026-11-29",
+ "record_updated": "2026-12-01",
  "schema": "my-job-fleet/proof-pack/v1",
  "testimonial": {
   "attribution": "Derek, the first user of My Job Fleet. Verbatim and unedited.",
