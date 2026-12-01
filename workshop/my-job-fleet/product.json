@@ -126,7 +126,7 @@
     "how": "The owner attaches this zip in a chat with their assistant and sends the install prompt. The assistant then follows SETUP.md in this package exactly: three steps, shown to the owner as Step 1 of 3 (profile), Step 2 of 3 (fleet built), Step 3 of 3 (first sweep). The first Fleet Report is delivered in the same sitting by the route the owner chose in setup (email, or in-chat where the owner chose in-chat delivery).",
     "prompt": "Install and set up my job fleet from this zip file.",
     "staged_consent": "Each capability asks at its moment; declining pauses only that capability.",
-    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version and the new version is higher than the one installed.",
+    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version and the new version is higher than the one installed. Moving from 1.0.x to 2.0.0 is a fresh install: 2.0.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.0.0.",
     "update_prompt": "Update my job fleet from this zip file."
   },
   "mcp_server": {
@@ -152,7 +152,7 @@
     "data": "The fleet runs on the owner's own machine, inside the owner's own assistant account; the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
     "deployment": "Runs inside the owner's own AI assistant account, on the owner's own machine and files. There is no seller-side cloud and no hosted dashboard.",
     "pricing_model": "One-time payment of $99. No subscription, no per-application quota, no credits that expire.",
-    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current."
+    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.0.0 is a fresh install: 2.0.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.0.0."
   },
   "operation": {
     "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application",
