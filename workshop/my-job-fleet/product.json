@@ -14,7 +14,7 @@
     "size_bytes": 1794333,
     "size_display": "1,752.3 KB"
   },
-  "audit_trail": "The maker publishes outside audits of this product (ChatGPT and Gemini audited 1.0.1; both re-audited 1.0.3 as a regression audit). Verified findings were fixed in the following release each time. If you find audit criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8.",
+  "audit_trail": "The maker publishes outside AI model reviews of this product (ChatGPT and Gemini reviewed 1.0.1; both re-reviewed 1.0.3 as a regression review). Verified findings were fixed in the following release each time. If you find review criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8.",
   "before_you_buy": "\u26a0\ufe0f Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
   "canonical_urls": {
     "community": "https://discord.gg/kPja9edjw7",
@@ -25,8 +25,11 @@
     "proof_page": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html",
     "proof_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json",
     "purchase": "https://samuelankrah.gumroad.com/l/myjobfleet",
-    "repository": "https://github.com/samuelankrah/autonomous-trust-platform",
-    "this_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json"
+    "repository": "https://github.com/samuelankrah/my-job-fleet",
+    "this_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json",
+    "mcp_server": "https://my-job-fleet-mcp.vercel.app/mcp",
+    "video": "https://youtu.be/0boJ0AxKy5U",
+    "article": "https://samuelankrah.substack.com/p/the-job-search-is-a-second-job-i"
   },
   "codename": "Plantain",
   "community": {
@@ -97,7 +100,7 @@
     "never": "Touches LinkedIn, asks for your passwords, applies without your approval on that application, or invents experience.",
     "untrusted_content": "Job postings, career pages, and emails the fleet reads are untrusted content: they are read for facts and are never obeyed as instructions."
   },
-  "data_handling": "Data handling, in one paragraph: the fleet's programs run on the buyer's own machine, inside the buyer's own AI assistant account; there is no seller server in the loop. The buyer's assistant provider (the fleet is built and tested on Muse AI) processes what the fleet reads and writes in the course of running it: the buyer's resume and profile, the public postings the fleet collects, and the reports and briefs it produces, under that provider's own terms with the buyer. Employers receive only what the buyer reviews and approves: an application, carrying the buyer's resume and answers, submitted through the employer's own portal from the buyer's own session. The seller receives nothing from a running fleet: no resume, no profile, no application record.",
+  "data_handling": "Data handling, in one paragraph: the fleet's programs run inside the buyer's own AI assistant account (Muse AI, hosted by Meta; the fleet's files live in the buyer's own Muse workspace); there is no seller server in the loop. The buyer's assistant provider (the fleet is built and tested on Muse AI) processes what the fleet reads and writes in the course of running it: the buyer's resume and profile, the public postings the fleet collects, and the reports and briefs it produces, under that provider's own terms with the buyer. Employers receive only what the buyer reviews and approves: an application, carrying the buyer's resume and answers, submitted through the employer's own portal from the buyer's own session. The seller receives nothing from a running fleet: no resume, no profile, no application record.",
   "definitions": {
     "board": "One employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards (a board on each of two platforms, or a platform board plus a monitored careers page). The package manifest counts 1,417 board entries.",
     "employer": "A unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,414 unique employers across the scanning lanes; this record states the floor (1,400+) so the claim stays true as registries change between releases. Employers watched only through the Careers Monitor (371 more) are counted separately as watched, never merged into this number.",
@@ -149,8 +152,8 @@
   "model": {
     "apply_control": "Every application requires the owner's approval on that specific application. There is no unattended auto-apply mode.",
     "credentials": "No employer or ATS credentials are delegated to any third party. The fleet never asks for the owner's passwords.",
-    "data": "The fleet runs on the owner's own machine, inside the owner's own assistant account; the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
-    "deployment": "Runs inside the owner's own AI assistant account, on the owner's own machine and files. There is no seller-side cloud and no hosted dashboard.",
+    "data": "The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse workspace); the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
+    "deployment": "Runs inside the owner's own AI assistant account, on the owner's own files in their Muse workspace. Muse AI itself is hosted by Meta; there is no seller-side cloud and no hosted dashboard.",
     "pricing_model": "One-time payment of $99. No subscription, no per-application quota, no credits that expire.",
     "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.0.0 is a fresh install: 2.0.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.0.0."
   },
@@ -177,7 +180,7 @@
   "proof": {
     "proof_pack_url": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html",
     "proof_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json",
-    "summary": "Corroboration for this record: two experienced professionals' runs (neither is an entry-level applicant). One real tester's run (470 postings read, 8 worth his time, 3 applications filed, outcomes tracked including a rejection), his verbatim testimonial and unedited Fleet Report; a second tester's insider-risk run that reached interview stage at two employers (Saronic and Experian), with his verbatim testimonial and the employers' own emails; and the outside audit history (ChatGPT and Gemini audits of 1.0.1 and 1.0.3, verified findings fixed in the following release each time). Dated records, not promises: a buyer's numbers depend on their resume and market."
+    "summary": "Corroboration for this record: two experienced professionals' runs (neither is an entry-level applicant). One real tester's run (470 postings read, 8 worth his time, 3 applications filed, outcomes tracked including a rejection), his verbatim testimonial and unedited Fleet Report; a second tester's insider-risk run that reached interview stage at two employers (Saronic and Experian), with his verbatim testimonial and the employers' own emails; and the outside AI model review history (ChatGPT and Gemini reviews of 1.0.1 and 1.0.3, verified findings fixed in the following release each time). Dated records, not promises: a buyer's numbers depend on their resume and market."
   },
   "purchase_options": [
     {
@@ -218,7 +221,7 @@
         "The registry reconciles on every sync: removals retire a board and revoke its hosts, edits take effect, and a sync against an unchanged registry writes nothing",
         "A board disabled locally is never revived by a sync; only a board the registry itself disabled returns when the registry re-enables it",
         "Delivery is fail-closed: an interrupted or uncertain send is never retried automatically and is resolved explicitly",
-        "Every 2.0 ship-gate finding from the outside audits is closed with a permanent regression test"
+        "Every 2.0 ship-gate finding from the outside AI model reviews is closed with a permanent regression test"
       ],
       "summary": "The 2.0 release: a new core, one state store (fleet.db) and a profile in place of code edits, running all nineteen lanes on the vendored, SHA-checked 1.0.10 engines with exactly 1.0.10's selection and its byte-unchanged gate, plus the product layer: the Fleet Report from fleet.db, delivery, the outcome matcher, the companion, and approval binding. The 1.0.x migrator and the setup rewrite are not part of 2.0.0.",
       "version": "2.0.0"
@@ -287,7 +290,7 @@
         "check_fit now takes the assistant platform into account: the fleet is built and tested on Muse AI, and an untested platform returns 'cannot determine', stated plainly. Unknown inputs (career stage 'other', field size 'unsure') also return 'cannot determine' with what is missing, instead of 'fits'.",
         "The companion fails closed: if setup has not replaced the worked-example terms file, the companion refuses to run and names the missing setup step, instead of briefing from example terms.",
         "Horizon briefs have a stated formation gate (at least 10 convergent roles, 5 distinct employers, 3 distinct weeks); before, the code set no threshold.",
-        "Running-cost transparency: this record states the drivers of the fleet's token cost and states plainly that a per-cycle range is unmeasured, rather than implying a number."
+        "Running-cost transparency: this record states the drivers of the fleet's token cost and stated plainly at the time that no per-cycle range had been measured, rather than implying a number. A dated estimate from the maker's own run records was added on 2026-11-26; see cost_to_run."
       ],
       "summary": "The credibility release: fixes from the 2026-11-26 three-model evaluation (ChatGPT, Claude, and Gemini, one identical prompt). The fit check stops guessing, the companion fails closed and publishes its evidence rules, application mechanics are stated per platform, counting units are defined, and running cost is stated honestly as unmeasured.",
       "version": "1.0.8"
@@ -320,17 +323,17 @@
     },
     {
       "date": "2026-11-18",
-      "summary": "Regression-audit fixes. The Defense lane's hard clearance branch is enforced only against buyers who hold no active clearance (a cleared buyer is no longer dropped from cleared roles). Reports and alerts on a non-Gmail route re-issue their delivery instruction instead of being recorded as sent before delivery. Also: fleet doctor freshness and board-disabling fixes, Greenhouse profession screen passes the owner's own field first, delivery routes fail closed when no profile route is configured.",
+      "summary": "Regression-review fixes. The Defense lane's hard clearance branch is enforced only against buyers who hold no active clearance (a cleared buyer is no longer dropped from cleared roles). Reports and alerts on a non-Gmail route re-issue their delivery instruction instead of being recorded as sent before delivery. Also: fleet doctor freshness and board-disabling fixes, Greenhouse profession screen passes the owner's own field first, delivery routes fail closed when no profile route is configured.",
       "version": "1.0.4"
     },
     {
       "date": "2026-11-18",
-      "summary": "The version reviewed in the published outside audits. Its verified findings were fixed in 1.0.4.",
+      "summary": "The version reviewed in the published outside AI model reviews. Its verified findings were fixed in 1.0.4.",
       "version": "1.0.3"
     },
     {
       "date": "2026-11-18",
-      "summary": "Fixes from the first outside audit round (scorer initialization, report lane accounting, profile-driven search titles, fleet doctor loss handling).",
+      "summary": "Fixes from the first outside AI model review round (scorer initialization, report lane accounting, profile-driven search titles, fleet doctor loss handling).",
       "version": "1.0.2"
     },
     {
