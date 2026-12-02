@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assurance Report: My Job Fleet 2.0.0</title>
+<meta name="description" content="Independent AI model reviews of the shipped My Job Fleet 2.0.0 artifact: verdicts, the consolidated findings register, and the maker's position, published in full with findings left open.">
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.6; color: #222; margin: 0; padding: 24px 16px 48px; background: #fff; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 0 0 8px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  h3 { font-size: 16px; margin: 20px 0 8px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: #0b57d0; }
+</style>
+</head>
+<body>
+<main>
+<h1>My Job Fleet 2.0.0: Artifact Assurance Report</h1>
+<p>Status: final, published December 2, 2026.</p>
+
+<h2>1. Artifact identity</h2>
+<ul>
+<li>Product: My Job Fleet, version 2.0.0 "Plantain", shipped December 1, 2026</li>
+<li>File: job-fleet.zip, 1,794,333 bytes</li>
+<li>SHA-256: c802bdb4aaabb6c5bfb4516c708984dd23ac97c6dcad327ccfb5e9850133945e</li>
+<li>MD5: 8510a4aeccd9dadbc22b2fc207a95bf6</li>
+<li>Contents: 333 files; the package carries its own per-file hash manifest (MANIFEST.sha256). All three reviewers below independently verified the archive hash and the manifest before reviewing.</li>
+</ul>
+<p>This report describes 2.0.0 exactly as shipped. No fix release exists; the findings below are published open, with the maker's response to each.</p>
+
+<h2>2. How this review was done</h2>
+<p>Three independent AI model reviews of the actual artifact (not the marketing pages), commissioned December 2, 2026, each under the same brief: inspect the zip's code, scripts, prompts, configuration, and tests; report on security, privacy, application safety, reliability, and prompt-injection posture; give a verdict and severity-rated findings; and check four public claims (approval before every submission, never asks for passwords, never touches LinkedIn, nothing of the buyer's is sent to the seller). A maker's inspection by the builder's own agent is included as a fourth, non-independent leg and labeled as such.</p>
+
+<h2>3. Verdicts</h2>
+<ul>
+<li>ChatGPT (Sam A, Plus; read the full archive, ran the package's version command): DO NOT SHIP. Eight findings (F-01 to F-08 below).</li>
+<li>Claude (Sam, Pro; read the full archive statically, verified all files against the manifest): DO NOT SHIP as a buyer package yet. Two High, four Medium, five Low findings.</li>
+<li>Gemini (Sam, AI Pro; reviewed the 14 extracted core modules plus the manifest, after its interface could not read the archive directly): SHIP WITH FINDINGS. Four findings, none release-blocking.</li>
+</ul>
+<p>The disagreement is mostly about one question: whether the release-readiness and claim-precision findings (package self-description, enforcement boundary) are shipping blockers. On the security core, all three agree.</p>
+
+<h2>4. Where all three agree</h2>
+<ul>
+<li>No credential collection, storage, or transmission anywhere in the code.</li>
+<li>No telemetry, licensing callback, analytics, or any path that sends buyer data to the seller. Outbound traffic goes to employer and ATS endpoints in the shipped registry, and to the buyer's own Gmail tool for report delivery.</li>
+<li>The fleet itself contains no submission code. Approval is cryptographically bound (posting snapshot, file hashes, answers, destination) and single-use, but the submission happens in the buyer's session outside the fleet's code, so enforcement rests on the assistant following the workflow. All three reviewers state this boundary; the product record now states it too.</li>
+<li>"Never asks for passwords": supported by all three.</li>
+<li>"Nothing of the buyer's is sent to the seller": supported by all three.</li>
+<li>"Never touches LinkedIn": supported with one precision. No code reaches linkedin.com and the trust tests assert LinkedIn links are refused. LinkedIn the employer has a board in the registry, scanned on SmartRecruiters. No buyer LinkedIn account is ever used.</li>
+<li>Search terms built from the buyer's profile are sent to employer ATS endpoints as part of searching. The product record now states this plainly.</li>
+</ul>
+
+<h2>5. Maker's inspection and test suite</h2>
+<p>Maker's inspection (not independent): archive hash matches the published fingerprint; network domains in code are employer job boards only; no seller endpoint; no password-handling code; no email-sending code in the package; per-file manifest present and verified.</p>
+<p>Packaged test suite, run locally by the maker on December 2, 2026, against the shipped artifact: Python unittest discovery over the package's tests/ directory ran 164 test methods in 30 minutes 37 seconds. Result: OK, zero failures, 23 skipped. Two honest qualifications: the suite is slow (a full run takes about half an hour, which is why ChatGPT's 60-second sandbox could not complete it), and the count basis differs from the package's internal "1,953" figure, which neither the maker nor Claude could reproduce by standard test discovery; 164 is the count of test methods unittest finds, and every one of them passes.</p>
+
+<h2>6. Findings register (consolidated)</h2>
+<h3>Release readiness</h3>
+<ul>
+<li>R1 (High, ChatGPT F-01 and Claude M4): the README inside the shipped zip describes the artifact as a release candidate that is "not yet a buyer package," and the setup instructions the assistant follows still carry the prior version's identity in places. TRUE. 2.0.0 was shipped from the final release candidate on the maker's decision; the package's internal documents were not fully reconciled to that decision. The product record and this report are the corrected public description. The in-package wording can only change in a future release, and this finding stays open until then.</li>
+<li>R2 (noted by ChatGPT and Claude): 2.0.0 ships no 1.0.x migrator; the carry-forward promise is qualified for that jump on the sales page.</li>
+</ul>
+<h3>Application safety</h3>
+<ul>
+<li>A1 (High, all three): no application-level duplicate prevention. Postings are deduplicated; multiple prepared application records for the same posting are not blocked. TRUE, open.</li>
+<li>A2 (High/Medium, all three): approval enforcement boundary, as stated in section 4. The approval excerpt is accepted as a caller-supplied string. TRUE as a boundary; disclosed on the record.</li>
+</ul>
+<h3>Security and reliability</h3>
+<ul>
+<li>S1 (Medium, Claude M1): the setup guide promises prompt-injection attempts are logged as security events and named in the next report; the report reads such events, but no code in 2.0.0 writes one. TRUE, open.</li>
+<li>S2 (Medium, Claude M3): a very large Fleet Report is passed to the Gmail tool as a single command-line argument and could exceed the operating system's per-argument limit, failing as "never sent." TRUE as a risk for unusually large reports; the delivery design never auto-retries an uncertain send.</li>
+<li>S3 (Medium, ChatGPT F-04): redirects are followed without re-validating every redirect destination against the allowlist in all fetch paths.</li>
+<li>S4 (Medium, Gemini): the legacy sandbox isolates environment and modules, not OS privileges; vendored prior-version engines run in-process after a hash check against their manifest, failing closed on mismatch.</li>
+<li>S5 (Low, ChatGPT F-07): the Phenom engine's cursor save swallows write errors silently. TRUE, open.</li>
+<li>S6 (Low, Gemini): helper binaries are resolved from the buyer's PATH, and a test kill-switch environment variable can hard-stop a run if set.</li>
+<li>S7 (Low, Claude): the run lock is check-then-write in two steps; an approval's destination is free text not re-checked against the allowlist; request headers identify as desktop Chrome.</li>
+</ul>
+<h3>Operational</h3>
+<ul>
+<li>O1 (Low, Gemini): outcome emails from 9 of 17 ATS sender domains have no shipped confirmation sample and stay in a proposed state until the owner reviews them manually.</li>
+<li>O2 (ChatGPT F-08): ChatGPT could not complete the packaged test suite inside its 60-second execution limit and recorded no test verdict. That is an environment limit, not a test failure; the maker's local run is in section 5.</li>
+</ul>
+
+<h2>7. Maker's position</h2>
+<p>2.0.0 remains the current release, sold and described as it stands in this report. The findings above are accepted as accurate where marked TRUE. Fixes belong to a future release made on its own merits, not a patch issued to improve this report. This report will be updated, not replaced, if the artifact changes.</p>
+
+<p><a href="./">Back to the product record</a> · <a href="proof.html">Proof pack</a> · <a href="product.json">Machine-readable product record</a></p>
+</main>
+</body>
+</html>

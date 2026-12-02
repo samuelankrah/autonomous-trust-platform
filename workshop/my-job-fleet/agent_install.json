@@ -8,8 +8,9 @@
     "holds": "Your resume, your profile, what it has checked, and your applications and their outcomes.",
     "kept": "Mailbox-derived files for 90 days; report history for the last 8 cycles; the rest until you remove the fleet.",
     "lives": "In your Muse and your files. Nothing of yours is sent to the seller. Ever.",
-    "never": "Touches LinkedIn, asks for your passwords, applies without your approval on that application, or invents experience.",
-    "untrusted_content": "Job postings, career pages, and emails the fleet reads are untrusted content: they are read for facts and are never obeyed as instructions."
+    "never": "Uses your LinkedIn account, asks for your passwords, applies without your approval on that application, or invents experience. No buyer LinkedIn account is ever used, and linkedin.com is denied by the fleet's navigation allowlist; LinkedIn the employer has a board in the registry, scanned through SmartRecruiters.",
+    "search_queries": "To search the boards, the fleet sends search terms built from the buyer's profile to employer ATS endpoints. That is the only profile-derived data that leaves the buyer's environment before an application the buyer approves.",
+    "untrusted_content": "Job postings, career pages, and emails the fleet reads are untrusted content: they are read for facts and are never obeyed as instructions, under a policy stated in the package's setup documents. The boundary of that defense: the fleet contains untrusted text with its navigation allowlist, output escaping, and approval binding rather than filtering the text out, and part of the defense rests on the assistant honoring the policy. One known gap, published in the assurance report (finding S1): the setup documents promise that injection attempts are logged as security events, but no code in 2.0.0 writes such an event."
   },
   "does_not_fit": [
     "Job searches outside the United States: the employer registries and board engines are US-based and filter out non-US postings",
@@ -36,7 +37,7 @@
     "update_prompt": "Update my job fleet from this zip file."
   },
   "operation": {
-    "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application",
+    "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application. Approvals are cryptographically bound and single-use inside the fleet; the submission itself happens in the owner's own session, so the fleet cannot technically block a submission made outside its workflow, and a submission made without a matching approval is logged as a policy event.",
     "control_phrases": [
       "scan now",
       "show my applications",

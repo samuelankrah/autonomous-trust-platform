@@ -99,6 +99,27 @@
       "version_audited": "1.0.3"
     },
     {
+      "auditor": "ChatGPT",
+      "date": "2026-12-02",
+      "outcome": "Verdict: do not ship. Eight findings, published in full in the assurance report; the findings are left open against 2.0.0 as shipped.",
+      "report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html",
+      "version_audited": "2.0.0"
+    },
+    {
+      "auditor": "Claude",
+      "date": "2026-12-02",
+      "outcome": "Verdict: do not ship as a buyer package yet. Two High, four Medium, and five Low findings, published in full in the assurance report; the findings are left open against 2.0.0 as shipped.",
+      "report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html",
+      "version_audited": "2.0.0"
+    },
+    {
+      "auditor": "Gemini",
+      "date": "2026-12-02",
+      "outcome": "Verdict: ship with findings. Four findings, none release-blocking, published in full in the assurance report; the findings are left open against 2.0.0 as shipped.",
+      "report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html",
+      "version_audited": "2.0.0"
+    },
+    {
       "note": "The two most serious findings in the 1.0.3 regression reviews: the Defense lane's hard clearance branch dropped cleared buyers from cleared roles, and reports on a non-Gmail route could be recorded as sent before delivery. Both were fixed in 1.0.4 (2026-11-18). If you find review criticism of this product, check the version it names against the current version in product.json before weighing it."
     }
   ]
