@@ -18,7 +18,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Purchase (Stripe, checkout under My Job Fleet; files delivered to the buyer's email shortly after purchase): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 - Community: Discord server "My Job Fleet", https://discord.gg/kPja9edjw7 (free preview tier open to anyone; buyer tier for verified purchasers, peer-led support under a posted charter).
-- LinkedIn: My Job Fleet page, https://www.linkedin.com/company/my-job-fleet/ (product presence and posts).
+- LinkedIn: My Job Fleet page, https://www.linkedin.com/company/my-job-fleet/ (the product's official profile; updates are published as release notes on Substack and in the Discord changelog channel, and announcements run on the maker's personal profile).
 - Artifact: job-fleet.zip, 1,752.3 KB, SHA-256 c802bdb4aaabb6c5bfb4516c708984dd23ac97c6dcad327ccfb5e9850133945e
 - Assurance report (independent AI model reviews of the shipped 2.0.0 artifact, verdicts and findings published open): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html
 - Coverage: 1,400+ employers searched across 19 board lanes, most lanes inside a 48-hour rotation and a few on weekly slots
