@@ -120,6 +120,27 @@
       "version_audited": "2.0.0"
     },
     {
+      "auditor": "ChatGPT, re-review",
+      "date": "2026-12-02",
+      "outcome": "Verdict: ship. Re-review of the patched 2.0.1 artifact across five rounds; the final round closed every assurance-register finding with executed evidence, no new defects.",
+      "report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html",
+      "version_audited": "2.0.1"
+    },
+    {
+      "auditor": "Claude, re-review",
+      "date": "2026-12-02",
+      "outcome": "Verdict: ship with findings on the round-5 candidate (one Nit), then ship with no findings on its delta spot-check of the final 2.0.1 artifact after the Nit's micro fix (fix pass 6).",
+      "report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html",
+      "version_audited": "2.0.1"
+    },
+    {
+      "auditor": "Gemini, re-review",
+      "date": "2026-12-02",
+      "outcome": "Verdict: ship. Final-round re-review of the patched 2.0.1 artifact; all assurance-register items closed, no new findings.",
+      "report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html",
+      "version_audited": "2.0.1"
+    },
+    {
       "note": "The two most serious findings in the 1.0.3 regression reviews: the Defense lane's hard clearance branch dropped cleared buyers from cleared roles, and reports on a non-Gmail route could be recorded as sent before delivery. Both were fixed in 1.0.4 (2026-11-18). If you find review criticism of this product, check the version it names against the current version in product.json before weighing it."
     }
   ]

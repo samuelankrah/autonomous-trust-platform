@@ -88,6 +88,52 @@
 <h2>7. Maker's position</h2>
 <p>2.0.0 remains the current release, sold and described as it stands in this report. The findings above are accepted as accurate where marked TRUE. Fixes belong to a future release made on its own merits, not a patch issued to improve this report. This report will be updated, not replaced, if the artifact changes.</p>
 
+<h2>8. Addendum: 2.0.1 (December 2, 2026)</h2>
+<p>The future release section 7 anticipated exists. My Job Fleet 2.0.1 "Plantain" was released December 2, 2026, as a patch on 2.0.0: no lane's selection changed, the scoring gate is byte-unchanged, and the registry and its totals are unchanged. Its sole purpose is to close the findings in section 6, each with a permanent regression test (suite L in the package). This addendum is that closure record; sections 1 to 7 above stand unaltered as the report on 2.0.0 exactly as shipped.</p>
+<ul>
+<li>Artifact: job-fleet.zip, 1,843,818 bytes</li>
+<li>SHA-256: 27be953b57edfb319118132c854f5430ba9b2c55c38a6973f90e6a1ecbff99f1</li>
+<li>MD5: e1b4a6787209e2b34e6b44383583c4f7</li>
+<li>Packaged test suite on the final artifact, run by the maker: 227 test methods ran, 0 failures, 0 errors, 23 skipped.</li>
+</ul>
+
+<h3>Closure of the section 6 register</h3>
+<p><strong>Release readiness</strong></p>
+<ul>
+<li>R1 (High): CLOSED. Fix passes 1 to 3. The in-package README, VERSION.md, the version string, and the NR-1 index now all name the same release, the shipped buyer package (the exact README wording was set by the maker's C-10 edits, including the line naming 2.0.1 "Plantain" as the shipped 2.0 buyer package and "## Quick start" without the testing qualifier); the README migration list runs through 0008 (finding F-4); the buyer profile template stamps new profiles 2.0.1 instead of a pre-release string; the README Quick Start lists suite L. A regression test fails on any release-candidate language in the package while VERSION.md states shipped. C-11 also closed here: the [2.0.0] changelog entry was not rewritten, and [2.0.1] and later entries use the Keep a Changelog headings, omitting empty ones.</li>
+<li>R2 (noted): stands as qualified. 2.0.1, like 2.0.0, ships no 1.0.x migrator and is a fresh install from 1.0.x; the sales page and the record say so.</li>
+</ul>
+<p><strong>Application safety</strong></p>
+<ul>
+<li>A1 (High): CLOSED. Fix passes 1 to 4. fleet application prepare refuses a second live application for the same posting: the duplicate check runs inside the write transaction, posting URLs are normalized (scheme and host case, default ports, http/https equivalence, repeated trailing slashes, tracking parameters dropped, surviving parameters sorted, path percent-decoded), path case follows a fail-closed policy, no-URL prepares are compared on normalized company and title, and the comparison also runs in the reverse order, against live applications that carry no posting (review finding N1, fix pass 4). Regression tests include TL21 (ten URL variants refused) and TL26 (both preparation orders).</li>
+<li>A2 (High/Medium) and S7 (Low): the actionable part is CLOSED, fix passes 1 and 2. An approval's destination is re-checked against the navigation allowlist when the approval bindings are computed, so recording, checking, and logging an approval all refuse a destination off known ground; a destination counts as a mailbox only under a strict full-match email rule, and obfuscated URL strings that merely contain "@" are refused. The boundary stated in section 4 is unchanged and remains disclosed: the fleet contains no submission code, and enforcement of the workflow at the submission step rests on the assistant, inside the buyer's own session. S7's remaining observations (the two-step run lock, the desktop Chrome request headers) stand as documented in section 6.</li>
+</ul>
+<p><strong>Security and reliability</strong></p>
+<ul>
+<li>S1 (Medium): CLOSED. Fix passes 1 to 4. A security-events writer (fleet/security_events.py) now exists and is wired into every surface the code stores: posting descriptions, titles, and every other stored posting field as postings are stored, and outcome-matcher email subjects and bodies as messages are stored. Security events the assistant files during a browser sweep to the legacy snag queue are bridged into the same store at report build, exactly once each; the bridge reads both queue locations, including the one the documented vendored command writes (review finding N2, fix pass 4). Regression tests include TL22 and TL27 (the documented command line itself).</li>
+<li>S2 (Medium): CLOSED. Fix passes 2 to 4. Delivery checks the report body against a conservative size limit (130,048 bytes, below the operating system's per-argument cap with the terminating NUL accounted for) before the mail tool is invoked; an oversize report is handed to the assistant through the existing handoff route with the outcome stated plainly, and nothing is sent or marked delivered on that path. The oversize decision is made from the file's size before it is read, and the handoff path verifies the artifact's SHA-256 by streaming before it vouches for the file (review finding NEW-01, fix pass 4). Regression tests include TL23 and boundary tests at limit-1, limit, and limit+1.</li>
+<li>S3 (Medium): CLOSED. Fix pass 1, hardened in pass 2. Every redirect destination is re-validated before it is followed, in the shared HTTP client's urllib transport and in the legacy curl shim, which now follows redirects one hop at a time and refuses a refused destination outright; both real-curl call sites pass -q first, so a buyer's curlrc cannot change a fetch.</li>
+<li>S4 (Medium): disposition stands, no code change in 2.0.1. The legacy sandbox isolates environment and modules, not OS privileges, and the vendored engines run in-process only after a hash check against their manifest, failing closed on mismatch. That is the shipped design, described accurately in section 6; nothing in 2.0.1 claims OS-level isolation. (The related S5 fix below is applied to the per-run sandbox copy only, after SHA verification, leaving the vendored tree untouched.)</li>
+<li>S5 (Low): CLOSED. Fix pass 1. The Phenom engine's cursor save no longer swallows write errors: a patch entry is applied to the per-run sandbox copy of the engine after SHA verification, so a write failure raises and fails the board instead of passing silently. The vendored tree is byte-identical to 2.0.0.</li>
+<li>S6 (Low): disposition stands, no code change in 2.0.1. Helper binaries are still resolved from the buyer's PATH and the test kill-switch variable still exists, as documented in section 6. (The curlrc half of the environment concern is closed under S3: curl is invoked with -q.)</li>
+</ul>
+<p><strong>Operational</strong></p>
+<ul>
+<li>O1 and O2 were operational notes, not defects; they stand as recorded in section 6.</li>
+</ul>
+<p><strong>Delivery-integrity findings from the December 2 outcome-durability probe</strong></p>
+<ul>
+<li>F-1: CLOSED. Fix pass 1. Delivery reads the report file once; the hash is computed over the bytes that are sent, and those bytes are sent.</li>
+<li>F-2: CLOSED. Fix pass 1; the confirmation hash check streams the file in bounded chunks since fix pass 5. --confirm-delivery verifies the file on disk still matches the recorded SHA-256 and refuses on mismatch.</li>
+<li>F-3: CLOSED. Fix passes 1 and 2. Outcome inserts are ignore-on-conflict and the apply step claims the proposal before writing, so racing runs cannot double-apply a message; the application's stage is read and advanced inside the claim transaction, so a later write cannot move a stage backwards.</li>
+<li>F-4: CLOSED with R1. The README migration list runs through 0008.</li>
+</ul>
+
+<h3>Re-review of 2.0.1</h3>
+<p>The same three reviewers re-reviewed the 2.0.1 artifact across five rounds as fix passes landed; each round's artifact was the exact zip named for that round, and reviewer findings that survived a round set the next pass's scope (the full trail is in the maker's fix ledger). Final round (round 5, on the fix-pass-5 candidate): Gemini SHIP; ChatGPT SHIP; Claude SHIP WITH FINDINGS, with one new Nit: the instant-alert cleanup added in fix pass 5 read an existing alert body file as strict UTF-8, so a body file corrupted outside the program (the program writes these files only as UTF-8) raised an uncaught UnicodeDecodeError, and on the submission-logging path it bypassed the rule that an alert failure never breaks the record.</p>
+<p>Fix pass 6 closed that Nit on the reviewer's own prescription: the read now replaces undecodable bytes, and the cleaned text is written back so the alert actually sends (regression tests TL32, covering both the direct path and the submission-logging path through the real CLI). Claude then spot-checked the delta on the final artifact above: its own probe re-run clean, TL32 passing, the [2.0.0] changelog span and the manifest verified, the write-back extension judged sound. Verdict: SHIP, no findings (<a href="https://claude.ai/chat/3f0e476c-0e00-467a-b168-e5e74780aa4d">review chat</a>).</p>
+<p>Final state of the register: every finding in section 6 is closed in 2.0.1 or stands with its disposition stated above; no High or Medium finding remains open, and no reviewer returned a do-not-ship verdict on the final artifact.</p>
+
 <p><a href="./">Back to the product record</a> · <a href="proof.html">Proof pack</a> · <a href="product.json">Machine-readable product record</a></p>
 </main>
 </body>
