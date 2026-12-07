@@ -42,7 +42,7 @@
   },
   "this_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json",
   "second_field_run": {
-    "tester": "Jude, a My Job Fleet user with over 3 years of experience in insider risk and data loss prevention. He set up the fleet himself on 2026-11-18. His testimonial is published with his approval, under his first name.",
+    "tester": "Jude, a My Job Fleet user with over 3 years of experience in insider risk and data loss prevention. He set up the fleet himself on 2026-11-18. He was a complimentary tester and paid nothing. His testimonial is published with his approval, under his first name.",
     "fleet_version": "1.0.0",
     "field": "Insider risk / data loss prevention (DLP)",
     "outcomes": [
@@ -69,6 +69,7 @@
     ],
     "testimonial": {
       "attribution": "Jude, a My Job Fleet user. Verbatim and unedited.",
+   "maker_note": "Maker's note: the employers' own messages in this pack record an initial recruiter conversation at Saronic (November 20, 2026) and an online assessment invitation at Experian (November 23, 2026). \"Interview stage\" is the tester's own summary of that progress.",
       "text": "I used Muse to run my insider-risk job search like a system, not a scramble. It verified roles on employer sites, kept my applications honest to my r\u00e9sum\u00e9, tracked every submission with proof, and only moved roles forward when the employer actually responded. That process got me to interview stage with Saronic and Experian \u2014 including a hiring-manager interview already scheduled. The biggest difference was clarity: I always knew what was submitted, what was still draft, and what needed my decision next.",
       "received": "2026-11-27"
     }
