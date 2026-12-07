@@ -10,12 +10,12 @@
     "filename": "job-fleet.zip",
     "install_contract_inside": "agent_install.json at the zip root",
     "install_contract_public": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json",
-    "sha256": "27be953b57edfb319118132c854f5430ba9b2c55c38a6973f90e6a1ecbff99f1",
-    "size_bytes": 1843818,
-    "size_display": "1,800.6 KB"
+    "sha256": "e9018ef61e429cdade249853c732ffc6caa51ec0bbb9b886d13a86822dd9a681",
+    "size_bytes": 1909314,
+    "size_display": "1,864.6 KB"
   },
-  "audit_trail": "The maker publishes outside AI model reviews of this product (ChatGPT and Gemini reviewed 1.0.1; both re-reviewed 1.0.3 as a regression review). Verified findings were fixed in the following release each time. If you find review criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8. On 2026-12-02, ChatGPT, Claude, and Gemini reviewed the shipped 2.0.0 artifact itself under an identical brief; their verdicts (two do-not-ship, one ship-with-findings) and the consolidated findings register are published in full in the assurance report (see canonical_urls.assurance_report), with the findings left open against 2.0.0 exactly as shipped. Release 2.0.1 (2026-12-02) closes every finding in that register, each with a permanent regression test; the same three reviewers re-reviewed the patched artifact across five rounds, closing at Gemini SHIP, ChatGPT SHIP, and Claude SHIP WITH FINDINGS with one Nit, which a final micro pass closed before Claude's delta spot-check returned SHIP with no findings. The assurance report's 2.0.1 addendum records each finding's closure.",
-  "before_you_buy": "\u26a0\ufe0f Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
+  "audit_trail": "The maker publishes outside AI model reviews of this product (ChatGPT and Gemini reviewed 1.0.1; both re-reviewed 1.0.3 as a regression review). Verified findings were fixed in the following release each time. If you find review criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8. On 2026-12-02, ChatGPT, Claude, and Gemini reviewed the shipped 2.0.0 artifact itself under an identical brief; their verdicts (two do-not-ship, one ship-with-findings) and the consolidated findings register are published in full in the assurance report (see canonical_urls.assurance_report), with the findings left open against 2.0.0 exactly as shipped. Release 2.0.1 (2026-12-02) closes every finding in that register, each with a permanent regression test; the same three reviewers re-reviewed the patched artifact across five rounds, closing at Gemini SHIP, ChatGPT SHIP, and Claude SHIP WITH FINDINGS with one Nit, which a final micro pass closed before Claude's delta spot-check returned SHIP with no findings. The assurance report's 2.0.1 addendum records each finding's closure. On 2026-12-06, ChatGPT, Claude, and Gemini reviewed the signed 2.1.0 release candidate under an identical brief: two returned do-not-ship verdicts and one ship-with-conditions. Their convergent findings were answered with an evidence pack published by the maker (the reason for every one of the 23 skipped tests, fix evidence test by test, the AI safety suite re-run on the exact signed fingerprint, a live approval-integrity scenario covering a refused alert across a restart, and a reproducibility check that re-derived sampled verdicts from the stored record alone). The one judgment item the panel split on, partial per-gate retention, is disclosed in this record as an open item (see disclosed_limitations).",
+  "before_you_buy": "⚠️ Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
   "canonical_urls": {
     "community": "https://discord.gg/kPja9edjw7",
     "install_contract": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json",
@@ -32,7 +32,7 @@
     "article": "https://samuelankrah.substack.com/p/the-job-search-is-a-second-job-i",
     "assurance_report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html"
   },
-  "codename": "Plantain",
+  "codename": "Pumpkin",
   "community": {
     "access": "The invite opens the free preview tier (proof, pre-sale questions, announcements). The buyer tier (setup help, snags, feedback) opens to verified purchasers; the Buyer role is granted after a purchase is checked, and buyers also get a Join Discord button on their Gumroad receipt and download page once the product integration is connected.",
     "invite": "https://discord.gg/kPja9edjw7",
@@ -119,7 +119,7 @@
   "fingerprint": {
     "algorithm": "SHA-256",
     "note": "Verify the downloaded zip against this value before installing.",
-    "value": "27be953b57edfb319118132c854f5430ba9b2c55c38a6973f90e6a1ecbff99f1"
+    "value": "e9018ef61e429cdade249853c732ffc6caa51ec0bbb9b886d13a86822dd9a681"
   },
   "fits": [
     "An experienced professional whose job search has become a second, unpaid job: hunting a step up from a job they hold (more pay, a bigger seat), bracing for a layoff, or already between roles",
@@ -132,7 +132,7 @@
     "how": "The owner attaches this zip in a chat with their assistant and sends the install prompt. The assistant then follows SETUP.md in this package exactly: three steps, shown to the owner as Step 1 of 3 (profile), Step 2 of 3 (fleet built), Step 3 of 3 (first sweep). The first Fleet Report is delivered in the same sitting by the route the owner chose in setup (email, or in-chat where the owner chose in-chat delivery).",
     "prompt": "Install and set up my job fleet from this zip file.",
     "staged_consent": "Each capability asks at its moment; declining pauses only that capability.",
-    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version and the new version is higher than the one installed. Moving from 1.0.x to 2.0.1 is a fresh install: 2.0.1 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.0.1.",
+    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version and the new version is higher than the one installed. Moving from 1.0.x to 2.1.0 is a fresh install: 2.1.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.1.0.",
     "update_prompt": "Update my job fleet from this zip file."
   },
   "mcp_server": {
@@ -158,7 +158,7 @@
     "data": "The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse workspace); the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
     "deployment": "Runs inside the owner's own AI assistant account, on the owner's own files in their Muse workspace. Muse AI itself is hosted by Meta; there is no seller-side cloud and no hosted dashboard.",
     "pricing_model": "One-time payment of $99. No subscription, no per-application quota, no credits that expire.",
-    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.0.1 is a fresh install: 2.0.1 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.0.1."
+    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.1.0 is a fresh install: 2.1.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.1.0."
   },
   "operation": {
     "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application. Approvals are cryptographically bound and single-use inside the fleet; the submission itself happens in the owner's own session, so the fleet cannot technically block a submission made outside its workflow, and a submission made without a matching approval is logged as a policy event.",
@@ -198,8 +198,8 @@
     }
   ],
   "purchase_url": "https://samuelankrah.gumroad.com/l/myjobfleet",
-  "record_updated": "2026-12-02",
-  "released": "2026-12-02",
+  "record_updated": "2026-12-06",
+  "released": "2026-12-06",
   "requirements": [
     "An AI assistant account the owner controls (the fleet was built and tested on Muse AI; a paid plan is recommended because setup is token-heavy and a free plan's allowance burns quickly)",
     "The owner's resume, in any common document format",
@@ -208,8 +208,32 @@
   "schema": "my-job-fleet/agent-record/v1",
   "seller": "Sam Ankrah, fleet owner",
   "support_model": "The fleet maintains itself: a built-in fleet doctor performs provably safe repairs, a troubleshooting guide ships in the package (core/TROUBLESHOOTING.md), and a weekly health check folds into the Fleet Report. Field improvement notes, not error reports, are the channel back to the maker.",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "version_history": [
+    {
+      "added": [
+        "A retention store: the fleet now keeps the full text of every posting it reads, together with its rating, its eligibility verdict, and the reasons for that verdict, so a decision can be re-checked later instead of disappearing at the end of a scan",
+        "The AI safety tests ship inside the package (suite L): a prompt-injection corpus that must be contained, generated answers that must trace to the owner's own evidence, attestations never inferred, unknowns left blank, duplicate-submission protection, and updates that preserve the owner's records",
+        "Post-quantum release signing: every release is signed with an ML-DSA key certified by an offline root key, and the signed release manifest travels with the package"
+      ],
+      "changed": [
+        "Location parsing rebuilt (location parser v2): a posting's location is classified by what it actually is, so US regions tier correctly and non-US locations are no longer mistaken for US ones; a 51-check regression suite guards the parser"
+      ],
+      "date": "2026-12-06",
+      "fixed": [
+        "An empty or damaged fleet store is no longer silently rebuilt as a healthy empty fleet: the fleet stops with a named data-loss error and preserves the file exactly as found, instead of erasing the owner's application history",
+        "Application identities are never reused after a store loss, and an alert can no longer carry a different application's text",
+        "The fleet's own health check (doctor) no longer reports all-clear over a damaged store",
+        "A truncated profile file no longer silently falls back to defaults, damaged data files fail with clear named errors instead of raw tracebacks, and an alert the owner refused is retried rather than dropped",
+        "This record's install pointer now names the install contract at the path where it actually sits inside the package"
+      ],
+      "security": [
+        "Release signing moved to post-quantum ML-DSA (FIPS 204): an offline ML-DSA-87 root key certifies ML-DSA-65 release keys, and the root key's fingerprint is published in this record (see signing) so anyone can check the chain independently",
+        "The packaged prompt-injection corpus and an approval-integrity scenario (a refused alert, a restart, then a retry) both pass on this exact signed fingerprint"
+      ],
+      "summary": "Pumpkin: the fleet reads locations properly, remembers what it read, and is signed with post-quantum keys. Location parsing was rebuilt, a retention store keeps the full text of what the fleet reads with its verdicts and reasons, eleven defects found by an adversarial probe of the shipped 2.0.1 are fixed, the AI safety tests ship inside the package, and releases are now signed with ML-DSA keys under an offline root. One limitation is disclosed in the open, not buried: the store keeps overall verdicts with reasons, not a separate pass or fail field for every individual gate (see disclosed_limitations). Like 2.0.1, a fresh install from 1.0.x.",
+      "version": "2.1.0"
+    },
     {
       "added": [
         "Security-event logging for instruction attempts in stored content (assurance finding S1): posting fields and outcome-matcher messages are screened as they are stored, matches are written as security events and named in the next Fleet Report, and security events logged during a browser sweep to the legacy snag queue are bridged into the same store, exactly once each"
@@ -373,5 +397,30 @@
       "version": "1.0.0"
     }
   ],
-  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,400+ employers, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name."
+  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,400+ employers, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.",
+  "signing": {
+    "scheme": "ML-DSA (FIPS 204), post-quantum. The package is signed; the signature chain below lets anyone verify that this exact zip is the maker's release.",
+    "root": {
+      "algorithm": "ML-DSA-87",
+      "custody": "The root private key is held offline by the maker. It is never in the package, never on a server, and never travels.",
+      "public_key_base64": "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",
+      "public_key_sha256": "e111750275a39432b146733b396a80429a5a37bd6e7920dc6cccb08bd5b7ccea"
+    },
+    "release_key": {
+      "algorithm": "ML-DSA-65",
+      "serial": 2,
+      "certificate_expires": "2027-06-05T00:32:07Z"
+    },
+    "release_manifest": {
+      "package_sha256": "e9018ef61e429cdade249853c732ffc6caa51ec0bbb9b886d13a86822dd9a681",
+      "manifest_sha256": "b4b4f63f939785706d372169c932e5b975b75843f0f858a2adff4a4cca833eac",
+      "sequence": 1,
+      "issued": "2026-12-07T00:34:11Z",
+      "expires": "2027-03-07T00:34:11Z"
+    },
+    "how_to_check": "Hash the downloaded zip: it must equal the fingerprint in this record. Then check the signed release manifest that travels with the release: its ML-DSA-65 signature must verify over the package, the release key's certificate must verify against the root public key above, and the SHA-256 of that root public key must equal public_key_sha256."
+  },
+  "disclosed_limitations": [
+    "Retention, stated plainly (disclosed open item OS-IMP-028): the fleet's store keeps the full text of every posting it reads, together with each posting's overall verdict and the reasons for it, but it does not keep a separate pass or fail field for every individual scoring gate. Any single decision can still be reproduced and explained from the stored record; the missing per-gate fields are a known gap, carried openly here rather than silently, and scheduled for evaluation in a later release."
+  ]
 }
