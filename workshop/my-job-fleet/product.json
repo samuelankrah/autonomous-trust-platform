@@ -24,7 +24,7 @@
     "product_page": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/",
     "proof_page": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html",
     "proof_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json",
-    "purchase": "https://samuelankrah.gumroad.com/l/myjobfleet",
+    "purchase": "https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00",
     "repository": "https://github.com/samuelankrah/my-job-fleet",
     "this_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json",
     "mcp_server": "https://my-job-fleet-mcp.vercel.app/mcp",
@@ -137,7 +137,7 @@
   "mcp_server": {
     "access": "Public, read-only, no authentication, no data collected.",
     "endpoint": "https://my-job-fleet-mcp.vercel.app/mcp",
-    "purpose": "Connect an assistant to this endpoint as a custom MCP connector to evaluate the product from its own record: facts, a fit check against its stated limits, version and fingerprint verification, version history, the install contract, and the purchase link. The server sells and delivers nothing; purchase stays at the seller's registers (Gumroad or Stripe) and requires the owner's approval.",
+    "purpose": "Connect an assistant to this endpoint as a custom MCP connector to evaluate the product from its own record: facts, a fit check against its stated limits, version and fingerprint verification, version history, the install contract, and the purchase link. The server sells and delivers nothing; purchase stays at the seller's registers (Stripe or Gumroad) and requires the owner's approval.",
     "registry_name": "io.github.samuelankrah/my-job-fleet",
     "repository": "https://github.com/samuelankrah/my-job-fleet",
     "tools": [
@@ -157,7 +157,7 @@
     "data": "The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse workspace); the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
     "deployment": "Runs inside the owner's own AI assistant account, on the owner's own files in their Muse workspace. Muse AI itself is hosted by Meta; there is no seller-side cloud and no hosted dashboard.",
     "pricing_model": "One-time payment of $99. No subscription, no per-application quota, no credits that expire.",
-    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from; installing one carries the owner's profile and records forward. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.1.0 is a fresh install: 2.1.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.1.0."
+    "updates": "Every update is included in the purchase price and delivered by re-download through the register the buyer purchased from (the Stripe delivery link serves the current release file; Gumroad buyers re-download from their library); updates are not pushed automatically. Installing one carries the owner's profile and records forward. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.1.0 is a fresh install: 2.1.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.1.0."
   },
   "operation": {
     "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application. Approvals are cryptographically bound and single-use inside the fleet; the submission itself happens in the owner's own session, so the fleet cannot technically block a submission made outside its workflow, and a submission made without a matching approval is logged as a policy event.",
@@ -174,11 +174,12 @@
   "price": {
     "amount": 99,
     "currency": "USD",
-    "refunds": "No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored.",
+    "refunds": "No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).",
     "type": "one-time payment, no subscription",
-    "updates": "Every update is included in the purchase price and delivered through the register the buyer purchased from. Stripe buyers' delivery link always holds the current version, and release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current."
+    "updates": "Every update is included in the purchase price and delivered by re-download through the register the buyer purchased from (the Stripe delivery link serves the current release file; Gumroad buyers re-download from their library); updates are not pushed automatically. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current."
   },
   "product": "My Job Fleet (US Only)",
+  "promise": "The fleet does the reading. You decide what is worth your time. Nothing applies without your approval.",
   "proof": {
     "proof_pack_url": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html",
     "proof_record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json",
@@ -186,17 +187,17 @@
   },
   "purchase_options": [
     {
-      "channel": "Gumroad",
-      "delivery": "The zip downloads at purchase.",
-      "url": "https://samuelankrah.gumroad.com/l/myjobfleet"
+      "channel": "Stripe (checkout under My Job Fleet)",
+      "delivery": "The buyer checks out with an email address; Link is accepted, so an AI assistant paying with the owner's approval can complete this checkout in one approval. The fleet files and setup instructions are delivered to that email shortly after purchase.",
+      "url": "https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00"
     },
     {
-      "channel": "Stripe (checkout under My Job Fleet)",
-      "delivery": "The buyer checks out with an email address; the fleet files and setup instructions are delivered to that email shortly after purchase.",
-      "url": "https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00"
+      "channel": "Gumroad",
+      "delivery": "The zip downloads at purchase. This is the human storefront.",
+      "url": "https://samuelankrah.gumroad.com/l/myjobfleet"
     }
   ],
-  "purchase_url": "https://samuelankrah.gumroad.com/l/myjobfleet",
+  "purchase_url": "https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00",
   "record_updated": "2026-12-06",
   "released": "2026-12-06",
   "requirements": [

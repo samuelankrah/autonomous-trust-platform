@@ -12,10 +12,11 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 - Product: My Job Fleet (US Only), version 2.1.0 "Pumpkin", released 2026-12-06
 - Seller: Sam Ankrah, fleet owner
-- Price: $99 USD, one-time payment, no subscription. Every update is included and delivered through the register you purchased from. Stripe buyers' delivery link always holds the current version; release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed; Discord is optional and never required to stay current.
-- Refunds: No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored.
-- Purchase (Gumroad, instant download): https://samuelankrah.gumroad.com/l/myjobfleet
-- Purchase (Stripe, checkout under My Job Fleet; files delivered to the buyer's email shortly after purchase): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
+- Price: $99 USD, one-time payment, no subscription. Every update is included in the price, and updates are delivered by re-download from the register you purchased from (the Stripe delivery link serves the current release file; Gumroad buyers re-download from their library), never pushed automatically; release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed; Discord is optional and never required to stay current.
+- Refunds: No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).
+- Promise: The fleet does the reading. You decide what is worth your time. Nothing applies without your approval.
+- Purchase (Stripe, agent checkout: Link accepted, files delivered to the buyer's email shortly after purchase): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
+- Purchase (Gumroad, human storefront, instant download): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 - Community: Discord server "My Job Fleet", https://discord.gg/kPja9edjw7 (free preview tier open to anyone; buyer tier for verified purchasers, peer-led support under a posted charter).
 - LinkedIn: My Job Fleet page, https://www.linkedin.com/company/my-job-fleet/ (product presence and posts).
@@ -136,5 +137,6 @@ On 2026-12-06 the same three reviewers reviewed the signed 2.1.0 release candida
 - Assurance report: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html
 - Proof pack: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html
 - Proof record: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json
-- Purchase: https://samuelankrah.gumroad.com/l/myjobfleet
+- Purchase (Stripe, agent checkout): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
+- Purchase (Gumroad, human storefront): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
