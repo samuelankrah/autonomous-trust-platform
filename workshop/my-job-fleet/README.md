@@ -1,6 +1,6 @@
 # My Job Fleet (US Only)
 
-> A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,400+ employers, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.
+> A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,581 employers searched and 430 watched, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.
 
 This page is the agent-readable record for My Job Fleet. It states the facts an agent needs to evaluate the product for its owner, quote it accurately, and, after the owner's approval, purchase and install it. The canonical machine-readable record is product.json at this same directory.
 
@@ -15,13 +15,13 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Product: My Job Fleet (US Only), version 2.2.0 "Pomegranate", released 2026-12-11
 - Seller: Sam Ankrah, fleet owner
 - Price: $99 USD, one-time payment, no subscription. Every update is included and delivered through the register the buyer purchased from.
-- Refunds: No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored by Gumroad. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).
+- Refunds: No refunds; the purchase delivers the complete fleet, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored by Gumroad. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).
 - Purchase (Stripe, agent checkout): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
 - Purchase (Gumroad, human storefront): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 - Community: Discord server "My Job Fleet", https://discord.gg/kPja9edjw7 (free preview tier open to anyone; buyer tier for verified purchasers, peer-led support under a posted charter).
 - Artifact: job-fleet.zip, 1,974.2 KB, SHA-256 e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d
-- Coverage: 1,400+ employers searched across 19 board lanes, most lanes inside a 48-hour rotation and a few on weekly slots
+- Coverage: 1,581 employers searched and 430 watched (2,005 covered in all) across 19 board lanes, most lanes inside a 48-hour rotation and a few on weekly slots
 
 ## Who it fits
 
@@ -48,8 +48,8 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 1. Present the facts above to the owner, including the limits and the no-refund term. Purchase requires the owner's approval; agents do not buy this product without it.
 2. Complete the purchase at the purchase URL with the owner's payment method. The owner receives the zip through the register they purchased from.
 3. Verify the downloaded zip: its SHA-256 must equal e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d.
-4. Install: the owner attaches the zip in a chat with their assistant and sends exactly: "Install and set up my job fleet from this zip file." The assistant follows SETUP.md inside the package (3 steps) and reads agent_install.json at the zip root for the structured contract. The same contract is published next to this record for pre-purchase inspection: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
-5. First run: the owner sends "run my first fleet sweep". Updates: the owner attaches a newer zip and sends "Update my job fleet from this zip file."
+4. Install: the owner pastes their purchase delivery link into a chat with their assistant and sends exactly: "Install and set up my job fleet from this delivery link." The assistant fetches the package and verifies it against the maker's signed release manifest before unpacking. The assistant follows SETUP.md inside the package (3 steps) and reads agent_install.json at the zip root for the structured contract. The same contract is published next to this record for pre-purchase inspection: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
+5. First run: the owner sends "run my first fleet sweep". Updates: from 2.2.0 the fleet checks this record at most once a week and offers updates in the Fleet Report; the owner approves, and the fleet verifies and installs. (Owners on 2.1.0 install 2.2.0 by hand one last time, from the delivery link.)
 
 ## MCP product server (connect an assistant to this record)
 
@@ -74,7 +74,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 ## Counting, defined
 
-- Employer: a unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,414 unique employers across the scanning lanes; this record states the floor (1,400+) so the claim stays true as registries change between releases. Employers watched only through the Careers Monitor (371 more) are counted separately as watched, never merged into this number.
+- Employer: a unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,581 unique employers across the scanning lanes; this record states the shipped counts exactly (1,581 searched, 430 watched, 2,005 unique employers in all, across 1,724 boards). Employers watched only through the Careers Monitor (424 of the 430 watched) are counted separately as watched, never merged into the searched number.
 - Board: one employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards. The package manifest counts 1,417 board entries.
 - Lane: one scanning pipeline (an engine, a registry, and the shared scoring gate), organized by platform or by watch type. The fleet has 19 lanes: 18 scanning lanes and the Careers Monitor watch lane.
 - Posting: one job listing observed on one board. The same role re-listed is a new posting observation; the companion groups observations by employer + title when it talks about roles.

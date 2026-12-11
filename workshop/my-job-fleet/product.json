@@ -80,7 +80,7 @@
     }
   },
   "coverage": {
-    "employers": "1,400+",
+    "employers": "1,581",
     "lanes": 19,
     "platforms_named": [
       "Workday",
@@ -105,7 +105,7 @@
   "data_handling": "Data handling, in one paragraph: the fleet's programs run inside the buyer's own AI assistant account (Muse AI, hosted by Meta; the fleet's files live in the buyer's own Muse workspace); there is no seller server in the loop. The buyer's assistant provider (the fleet is built and tested on Muse AI) processes what the fleet reads and writes in the course of running it: the buyer's resume and profile, the public postings the fleet collects, and the reports and briefs it produces, under that provider's own terms with the buyer. Employers receive only what the buyer reviews and approves: an application, carrying the buyer's resume and answers, submitted through the employer's own portal from the buyer's own session. The seller receives nothing from a running fleet: no resume, no profile, no application record. One disclosure in the other direction: searching sends search terms built from the buyer's profile to employer ATS endpoints, because that is how the boards are queried.",
   "definitions": {
     "board": "One employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards (a board on each of two platforms, or a platform board plus a monitored careers page). The package manifest counts 1,724 board entries.",
-    "employer": "A unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,581 unique employers across the scanning lanes; this record states the floor (1,400+) so the claim stays true as registries change between releases. Employers watched only through the Careers Monitor (424 more) are counted separately as watched, never merged into this number.",
+    "employer": "A unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,581 unique employers across the scanning lanes; this record states the shipped counts exactly (1,581 searched, 430 watched, 2,005 unique employers in all, across 1,724 boards). Employers watched only through the Careers Monitor (424 of the 430 watched) are counted separately as watched, never merged into the searched number.",
     "lane": "One scanning pipeline: an engine, a registry, and the shared scoring gate, organized by platform (Workday, Greenhouse, and 14 more) or by watch type (Careers Monitor). The fleet has 19 lanes: 18 scanning lanes and the Careers Monitor watch lane.",
     "posting": "One job listing observed on one board. The same role re-listed is a new posting observation; the companion's signals layer groups observations by employer + title when it talks about roles."
   },
@@ -159,7 +159,7 @@
     "data": "The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse workspace); the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
     "deployment": "Runs inside the owner's own AI assistant account, on the owner's own files in their Muse workspace. Muse AI itself is hosted by Meta; there is no seller-side cloud and no hosted dashboard.",
     "pricing_model": "One-time payment of $99. No subscription, no per-application quota, no credits that expire.",
-    "updates": "Every update is included in the purchase price and delivered by re-download through the register the buyer purchased from (the Stripe delivery link serves the current release file; Gumroad buyers re-download from their library); updates are not pushed automatically. Installing one carries the owner's profile and records forward. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.2.0 is a fresh install: 2.2.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.2.0."
+    "updates": "Every update is included in the purchase price. From 2.2.0 the fleet checks this record at most once a week; when a newer version exists, the Fleet Report offers it, the package is downloaded and verified against this record's fingerprint and the maker's signed release manifest, and it installs only with the owner's approval. Installing one carries the owner's profile and records forward. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.2.0 is a fresh install: 2.2.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.2.0."
   },
   "operation": {
     "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application. Approvals are cryptographically bound and single-use inside the fleet; the submission itself happens in the owner's own session, so the fleet cannot technically block a submission made outside its workflow, and a submission made without a matching approval is logged as a policy event.",
@@ -176,9 +176,9 @@
   "price": {
     "amount": 99,
     "currency": "USD",
-    "refunds": "No refunds; the buyer receives the complete files at purchase, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).",
+    "refunds": "No refunds; the purchase delivers the complete fleet, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).",
     "type": "one-time payment, no subscription",
-    "updates": "Every update is included in the purchase price and delivered by re-download through the register the buyer purchased from (the Stripe delivery link serves the current release file; Gumroad buyers re-download from their library); updates are not pushed automatically. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current."
+    "updates": "Every update is included in the purchase price. From 2.2.0 the fleet checks this record at most once a week; when a newer version exists, the Fleet Report offers it, the package is downloaded and verified against this record's fingerprint and the maker's signed release manifest, and it installs only with the owner's approval. Installing one carries the owner's profile and records forward. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current."
   },
   "product": "My Job Fleet (US Only)",
   "promise": "The fleet does the reading. You decide what is worth your time. Nothing applies without your approval.",
@@ -190,7 +190,7 @@
   "purchase_options": [
     {
       "channel": "Stripe (checkout under My Job Fleet)",
-      "delivery": "The buyer checks out with an email address; Link is accepted, so an AI assistant paying with the owner's approval can complete this checkout in one approval. The fleet files and setup instructions are delivered to that email shortly after purchase.",
+      "delivery": "The buyer checks out with an email address; Link is accepted, so an AI assistant paying with the owner's approval can complete this checkout in one approval. The confirmation page delivers the download link and install instructions immediately after purchase.",
       "url": "https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00"
     },
     {
@@ -425,7 +425,7 @@
       "version": "1.0.0"
     }
   ],
-  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,400+ employers, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.",
+  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,581 employers searched and 430 watched, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.",
   "update": {
     "version": "2.2.0",
     "codename": "Pomegranate",
