@@ -1,5 +1,20 @@
 name: Deploy workshop to GitHub Pages
 
+# Design rule (fleet-reviewed 2026-12-11, run 48824166447 post-mortem):
+# a run must produce exactly ONE "github-pages" artifact. The build job
+# uploads it once; the deploy job only deploys it. Recovery retries the
+# deployment against the existing artifact, never a re-upload: the old
+# deploy-retry job re-uploaded into the same run, and deploy-pages refuses
+# a run holding two artifacts with that name, so the retry permanently
+# poisoned the run it was meant to heal. Attempt 1 of that run also showed
+# the other failure shape this design absorbs: deploy-pages queried the
+# artifact ~0.4s after upload and found 0 (GitHub artifact-visibility lag;
+# upstream reports delays up to ~46s), so the deploy job waits and retries
+# the deploy step once before failing.
+# If a run still fails, recovery is a FRESH workflow_dispatch run, never
+# an in-place re-run: artifacts persist across a run's attempts, so a
+# re-run inherits whatever the earlier attempts left behind.
+
 on:
   push:
     branches:
@@ -19,10 +34,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -35,32 +47,43 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "workshop"
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
 
-  # Self-healing retry: the deploy step fails intermittently on GitHub's side
-  # (observed 2026-11-25 and 2026-11-27) while every earlier step succeeds.
-  # If the first deploy job fails, run the whole job once more automatically
-  # so a transient GitHub error never leaves the site stale or needs a human.
-  deploy-retry:
-    needs: deploy
-    if: failure()
+  deploy:
+    needs: build
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy_1.outputs.page_url || steps.deploy_2.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout (for the verify step's expectations)
         uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: "workshop"
-      - name: Deploy to GitHub Pages
-        id: deployment
+      - name: Deploy to GitHub Pages (attempt 1)
+        id: deploy_1
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+      - name: Wait for artifact visibility before the retry
+        if: steps.deploy_1.outcome == 'failure'
+        run: |
+          echo "::warning::First deploy attempt failed; waiting 60s, then retrying the deployment against the same artifact."
+          sleep 60
+      - name: Deploy to GitHub Pages (attempt 2, same artifact)
+        id: deploy_2
+        if: steps.deploy_1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - name: Verify the live record matches this commit
+        if: steps.deploy_1.outcome == 'success' || steps.deploy_2.outcome == 'success'
+        run: |
+          expected_version=$(python3 -c "import json; print(json.load(open('workshop/my-job-fleet/product.json'))['version'])")
+          expected_sha=$(python3 -c "import json; print(json.load(open('workshop/my-job-fleet/product.json'))['artifact']['sha256'])")
+          url="https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json"
+          for i in $(seq 1 18); do
+            live=$(curl -s "$url" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['version'], d['artifact']['sha256'])" 2>/dev/null || echo "unavailable")
+            echo "check $i: live = $live | expected = $expected_version $expected_sha"
+            if [ "$live" = "$expected_version $expected_sha" ]; then
+              echo "Live record verified: version $expected_version, artifact $expected_sha"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Live record does not match this commit after 3 minutes (expected $expected_version / $expected_sha)."
+          exit 1
