@@ -10,11 +10,11 @@
     "filename": "job-fleet.zip",
     "install_contract_inside": "agent_install.json at the zip root",
     "install_contract_public": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json",
-    "sha256": "e9018ef61e429cdade249853c732ffc6caa51ec0bbb9b886d13a86822dd9a681",
-    "size_bytes": 1909314,
-    "size_display": "1,864.6 KB"
+    "sha256": "e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d",
+    "size_bytes": 2021628,
+    "size_display": "1,974.2 KB"
   },
-  "audit_trail": "The maker publishes outside AI model reviews of this product (ChatGPT and Gemini reviewed 1.0.1; both re-reviewed 1.0.3 as a regression review). Verified findings were fixed in the following release each time. If you find review criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8. On 2026-12-02, ChatGPT, Claude, and Gemini reviewed the shipped 2.0.0 artifact itself under an identical brief; their verdicts (two do-not-ship, one ship-with-findings) and the consolidated findings register are published in full in the assurance report (see canonical_urls.assurance_report), with the findings left open against 2.0.0 exactly as shipped. Release 2.0.1 (2026-12-02) closes every finding in that register, each with a permanent regression test; the same three reviewers re-reviewed the patched artifact across five rounds, closing at Gemini SHIP, ChatGPT SHIP, and Claude SHIP WITH FINDINGS with one Nit, which a final micro pass closed before Claude's delta spot-check returned SHIP with no findings. The assurance report's 2.0.1 addendum records each finding's closure. On 2026-12-06, ChatGPT, Claude, and Gemini reviewed the signed 2.1.0 release candidate under an identical brief: two returned do-not-ship verdicts and one ship-with-conditions. Their convergent findings were answered with an evidence pack published by the maker (the reason for every one of the 23 skipped tests, fix evidence test by test, the AI safety suite re-run on the exact signed fingerprint, a live approval-integrity scenario covering a refused alert across a restart, and a reproducibility check that re-derived sampled verdicts from the stored record alone). The one judgment item the panel split on, partial per-gate retention, is disclosed in this record as an open item (see disclosed_limitations).",
+  "audit_trail": "The maker publishes outside AI model reviews of this product (ChatGPT and Gemini reviewed 1.0.1; both re-reviewed 1.0.3 as a regression review). Verified findings were fixed in the following release each time. If you find review criticism of this product, check the version it names against the current version above before weighing it: criticism of 1.0.3 describes a superseded artifact, and its two most serious findings (Defense clearance handling and delivery confirmation on handed-off reports) were fixed in 1.0.4. On 2026-11-26 the three major assistants (ChatGPT, Claude, and Gemini) evaluated 1.0.7 under an identical prompt; their verified credibility findings (fit-check verdicts returned on unknown inputs and for untested platforms, the companion able to brief from unswapped example terms, unpublished companion evidence rules and per-platform application mechanics, undefined counting units, and an unmeasured running cost) were fixed in 1.0.8. On 2026-12-02, ChatGPT, Claude, and Gemini reviewed the shipped 2.0.0 artifact itself under an identical brief; their verdicts (two do-not-ship, one ship-with-findings) and the consolidated findings register are published in full in the assurance report (see canonical_urls.assurance_report), with the findings left open against 2.0.0 exactly as shipped. Release 2.0.1 (2026-12-02) closes every finding in that register, each with a permanent regression test; the same three reviewers re-reviewed the patched artifact across five rounds, closing at Gemini SHIP, ChatGPT SHIP, and Claude SHIP WITH FINDINGS with one Nit, which a final micro pass closed before Claude's delta spot-check returned SHIP with no findings. The assurance report's 2.0.1 addendum records each finding's closure. On 2026-12-06, ChatGPT, Claude, and Gemini reviewed the signed 2.1.0 release candidate under an identical brief: two returned do-not-ship verdicts and one ship-with-conditions. Their convergent findings were answered with an evidence pack published by the maker (the reason for every one of the 23 skipped tests, fix evidence test by test, the AI safety suite re-run on the exact signed fingerprint, a live approval-integrity scenario covering a refused alert across a restart, and a reproducibility check that re-derived sampled verdicts from the stored record alone). The one judgment item the panel split on, partial per-gate retention, is disclosed in this record as an open item (see disclosed_limitations). On 2026-12-11, ChatGPT, Claude, and Gemini reviewed this release's candidates: the panel's re-review found the release-signing trust chain unanchored in the shipped code (finding B-4), the candidate was rebuilt with the maker's root fingerprint pinned in the package and the update path verifying the signed manifest, and the final fingerprint passed all three reviewers with full test execution.",
   "before_you_buy": "⚠️ Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
   "canonical_urls": {
     "community": "https://discord.gg/kPja9edjw7",
@@ -31,7 +31,7 @@
     "article": "https://samuelankrah.substack.com/p/the-job-search-is-a-second-job-i",
     "assurance_report": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/assurance.html"
   },
-  "codename": "Pumpkin",
+  "codename": "Pomegranate",
   "community": {
     "access": "The invite opens the free preview tier (proof, pre-sale questions, announcements). The buyer tier (setup help, snags, feedback) opens to verified purchasers; the Buyer role is granted after a purchase is checked, and buyers also get a Join Discord button on their Gumroad receipt and download page once the product integration is connected.",
     "invite": "https://discord.gg/kPja9edjw7",
@@ -104,8 +104,8 @@
   },
   "data_handling": "Data handling, in one paragraph: the fleet's programs run inside the buyer's own AI assistant account (Muse AI, hosted by Meta; the fleet's files live in the buyer's own Muse workspace); there is no seller server in the loop. The buyer's assistant provider (the fleet is built and tested on Muse AI) processes what the fleet reads and writes in the course of running it: the buyer's resume and profile, the public postings the fleet collects, and the reports and briefs it produces, under that provider's own terms with the buyer. Employers receive only what the buyer reviews and approves: an application, carrying the buyer's resume and answers, submitted through the employer's own portal from the buyer's own session. The seller receives nothing from a running fleet: no resume, no profile, no application record. One disclosure in the other direction: searching sends search terms built from the buyer's profile to employer ATS endpoints, because that is how the boards are queried.",
   "definitions": {
-    "board": "One employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards (a board on each of two platforms, or a platform board plus a monitored careers page). The package manifest counts 1,417 board entries.",
-    "employer": "A unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,414 unique employers across the scanning lanes; this record states the floor (1,400+) so the claim stays true as registries change between releases. Employers watched only through the Careers Monitor (371 more) are counted separately as watched, never merged into this number.",
+    "board": "One employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards (a board on each of two platforms, or a platform board plus a monitored careers page). The package manifest counts 1,724 board entries.",
+    "employer": "A unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,581 unique employers across the scanning lanes; this record states the floor (1,400+) so the claim stays true as registries change between releases. Employers watched only through the Careers Monitor (424 more) are counted separately as watched, never merged into this number.",
     "lane": "One scanning pipeline: an engine, a registry, and the shared scoring gate, organized by platform (Workday, Greenhouse, and 14 more) or by watch type (Careers Monitor). The fleet has 19 lanes: 18 scanning lanes and the Careers Monitor watch lane.",
     "posting": "One job listing observed on one board. The same role re-listed is a new posting observation; the companion's signals layer groups observations by employer + title when it talks about roles."
   },
@@ -118,7 +118,7 @@
   "fingerprint": {
     "algorithm": "SHA-256",
     "note": "Verify the downloaded zip against this value before installing.",
-    "value": "e9018ef61e429cdade249853c732ffc6caa51ec0bbb9b886d13a86822dd9a681"
+    "value": "e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d"
   },
   "fits": [
     "An experienced professional whose job search has become a second, unpaid job: hunting a step up from a job they hold (more pay, a bigger seat), bracing for a layoff, or already between roles",
@@ -128,11 +128,13 @@
   ],
   "install": {
     "first_run_prompt": "run my first fleet sweep",
-    "how": "The owner attaches this zip in a chat with their assistant and sends the install prompt. The assistant then follows SETUP.md in this package exactly: three steps, shown to the owner as Step 1 of 3 (profile), Step 2 of 3 (fleet built), Step 3 of 3 (first sweep). The first Fleet Report is delivered in the same sitting by the route the owner chose in setup (email, or in-chat where the owner chose in-chat delivery).",
-    "prompt": "Install and set up my job fleet from this zip file.",
+    "how": "Primary route (link): the owner pastes their purchase delivery link into a chat with their assistant and sends the install prompt. The assistant runs `python3 -m fleet fetch-install <the link>`: the fleet fetches the package itself and verifies it BEFORE unpacking, against the maker's signed release manifest (the package's SHA-256 and byte size, the manifest's post-quantum ML-DSA signature, and the release key's certificate chain up to the maker's offline root key). Any failure is a named refusal (EXPIRED_LINK, BLOCKED_FETCH, NOT_AN_ARCHIVE, SHA256_MISMATCH, SIGNATURE_INVALID) in plain words and installs nothing. On success the fleet installs and prints a post-install receipt (version, verified fingerprint, installed file count, delivery source domain only; the full link is never recorded). The assistant then follows SETUP.md in this package exactly: three steps, shown to the owner as Step 1 of 3 (profile), Step 2 of 3 (fleet built), Step 3 of 3 (first sweep). Fallback route (zip): the owner attaches job-fleet.zip and sends the zip prompt; the same verification runs against the signed manifest or the fingerprint published at agent_record_url before setup. The first Fleet Report is delivered in the same sitting by the route the owner chose in setup (email, or in-chat where the owner chose in-chat delivery).",
+    "primary": "delivery_link",
+    "prompt": "Install and set up my job fleet from this delivery link.",
     "staged_consent": "Each capability asks at its moment; declining pauses only that capability.",
-    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version and the new version is higher than the one installed. Moving from 1.0.x to 2.1.0 is a fresh install: 2.1.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.1.0.",
-    "update_prompt": "Update my job fleet from this zip file."
+    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version and the new version is higher than the one installed. Moving from 1.0.x to 2.2.0 is a fresh install: 2.2.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.2.0. From this release, the fleet also checks the product record at most once a week for a newer version and offers it in the Fleet Report with its changes itemized; an offered update is downloaded, verified against the record's fingerprint, and installed only on the owner's explicit approval of that update (fleet update install --approve). Nothing is ever installed silently.",
+    "update_prompt": "Update my job fleet from this zip file.",
+    "zip_prompt": "Install and set up my job fleet from this zip file."
   },
   "mcp_server": {
     "access": "Public, read-only, no authentication, no data collected.",
@@ -157,7 +159,7 @@
     "data": "The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse workspace); the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner reviews and approves. The seller receives nothing from a running fleet.",
     "deployment": "Runs inside the owner's own AI assistant account, on the owner's own files in their Muse workspace. Muse AI itself is hosted by Meta; there is no seller-side cloud and no hosted dashboard.",
     "pricing_model": "One-time payment of $99. No subscription, no per-application quota, no credits that expire.",
-    "updates": "Every update is included in the purchase price and delivered by re-download through the register the buyer purchased from (the Stripe delivery link serves the current release file; Gumroad buyers re-download from their library); updates are not pushed automatically. Installing one carries the owner's profile and records forward. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.1.0 is a fresh install: 2.1.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.1.0."
+    "updates": "Every update is included in the purchase price and delivered by re-download through the register the buyer purchased from (the Stripe delivery link serves the current release file; Gumroad buyers re-download from their library); updates are not pushed automatically. Installing one carries the owner's profile and records forward. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. The Discord community is optional and never required to stay current. Moving from 1.0.x to 2.2.0 is a fresh install: 2.2.0 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.2.0."
   },
   "operation": {
     "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application. Approvals are cryptographically bound and single-use inside the fleet; the submission itself happens in the owner's own session, so the fleet cannot technically block a submission made outside its workflow, and a submission made without a matching approval is logged as a policy event.",
@@ -198,8 +200,8 @@
     }
   ],
   "purchase_url": "https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00",
-  "record_updated": "2026-12-06",
-  "released": "2026-12-06",
+  "record_updated": "2026-12-11",
+  "released": "2026-12-11",
   "requirements": [
     "An AI assistant account the owner controls (the fleet was built and tested on Muse AI; a paid plan is recommended because setup is token-heavy and a free plan's allowance burns quickly)",
     "The owner's resume, in any common document format",
@@ -208,8 +210,34 @@
   "schema": "my-job-fleet/agent-record/v1",
   "seller": "Sam Ankrah, fleet owner",
   "support_model": "The fleet maintains itself: a built-in fleet doctor performs provably safe repairs, a troubleshooting guide ships in the package (core/TROUBLESHOOTING.md), and a weekly health check folds into the Fleet Report. Field improvement notes, not error reports, are the channel back to the maker.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "version_history": [
+  {
+    "version": "2.2.0",
+    "date": "2026-12-11",
+    "summary": "Pomegranate: the fleet can now keep itself current. The update channel arrives (a weekly check of this record, a verified download, installation only on the owner's approval), new installs start from the purchase delivery link under the maker's signed release manifest, email-a-posting destinations are classified against the employer before any approval can bind to them, each cycle reads an evidence-ranked target set first without narrowing coverage, and postings that miss by exactly one gate are shown as near misses instead of dropped silently. This release's review history: ChatGPT, Claude, and Gemini reviewed the candidates, the panel's re-review found the release-signing trust chain unanchored in the shipped code (B-4), the fix pins the maker's root fingerprint in the package, and the final fingerprint passed all three reviewers with full test execution. No lane's selection or scoring changes: the gate and the employer registry are byte-identical to 2.1.0's. Like 2.1.0, a fresh install from 1.0.x; a 2.1.0 fleet reaches this release by installing the package over it, the manual route one last time.",
+    "added": [
+      "The update channel (fleet update): at most once a week the fleet reads this record, and when a newer version exists the Fleet Report offers it with its changes itemized; an offered update is downloaded, verified against this record's fingerprint and the maker's signed release manifest, and installed only on the owner's explicit approval (fleet update install --approve), with the owner's profile, store, and reports preserved byte-for-byte and the previous version recoverable (fleet update rollback)",
+      "Link-primary delivery (fleet fetch-install): a new install starts from the purchase delivery link; the fleet fetches the package itself and verifies it before unpacking, against the maker's signed release manifest (the manifest's ML-DSA signature, the release key's certificate chain to the offline root key, the signature over the package bytes, SHA-256 and size), with named plain-words refusals (EXPIRED_LINK, BLOCKED_FETCH, NOT_AN_ARCHIVE, SHA256_MISMATCH, SIGNATURE_INVALID) and a post-install receipt; the zip remains the fallback under the same verification",
+      "The mailbox destination rule: an 'email your resume' destination is classified against the employer before any approval can bind to it. The employer's own domain (from verified registry metadata only) approves normally; anything else is flagged into the Fleet Report's segregated External Email Destinations section and can be approved only one at a time, with per-item acknowledgment; lookalike and homograph domains, disposable-mail domains, domains with no valid MX record, and domains registered in the last 30 days are blocked outright with no override",
+      "The targeting layer (fleet targets): each cycle reads a small evidence-ranked set of employers first (up to 25, each with a plain why-line and a mapping-confidence marker), which the owner can add to, remove from, and reorder; the broad sweep still runs behind it, so targeting changes the order, never the coverage",
+      "Near-miss visibility: a posting that fails exactly one gate, with every other gate demonstrably passed, is shown in its own Fleet Report section ('Near misses (not matches)') with the gap stated (the pay gap in dollars, or the location gap in straight-line miles); near misses are never counted as matches and can never be applied for, and eligibility never widens on its own"
+    ],
+    "changed": [
+      "The install contract leads with the delivery link: agent_install.json and SETUP.md make the link the primary install path and the zip the documented fallback; the three-step owner experience is unchanged",
+      "The update verb is install (fleet update install, never apply): the standing rule against any subcommand named apply or submit now carries behavioral tests (suite I, T-I8 to T-I11) proving no submission is recorded without a valid approval bound to that exact application, approvals are single-use and replay-proof, and the update channel contacts only this record and the package address it publishes"
+    ],
+    "fixed": [
+      "F-1: a posting description changed and re-fetched in the same second could be missed by the approval binding, so a changed posting still matched its approval; the snapshot now breaks ties on insertion order (the later fetch wins), and a regression test proves the same-second change fails the approval check",
+      "F-2: the approval CLI answered a missing resume or answers file, or a malformed answers file, with a raw traceback; these are now named refusals (exit 2 with the standard one-JSON refusal)",
+      "Panel fix pass (AI fleet panel review, 2026-12-11): a mailbox approval now binds the exact email payload (the canonical recipient, the exact subject, the hash of the exact body, and the attachment manifest) inside the approval; posting descriptions are tracked in an observation history separate from content deduplication, so a description that reverts (A, then B, then A again) is detected as a change; ambiguous recipient inputs are refused wholesale before canonicalization; the employer's canonical domain comes only from verified registry metadata, never from a posting or application URL; flagged external email destinations are disclosed in the Fleet Report from pending applications, before any approval; the mailbox probe overrides are test hooks only, and a probe that cannot answer is disclosed as UNVERIFIED, never as passed",
+      "Panel fix pass 2 (AI fleet panel re-review, 2026-12-11): the trust-anchor fix recorded under Security, plus its companion items: the mailbox brand-containment check also runs on each domain label's confusable skeleton, so a homograph or digit-swap spelling of the employer's brand blocks as the lookalike it is (N-a); a mailto subject still carrying a literal encoded line break after one decode is refused (N-e); and an approval recorded before 2.2.0 fails its check with a named reason asking the owner to approve again, instead of an opaque binding difference (N-b)"
+    ],
+    "security": [
+      "B-4, found by the AI fleet panel's review of this release's candidates: the release-signing trust chain was not anchored in the shipped code. Fetch-install took its root of trust from a caller-suppliable anchor bundle, and fleet update install verified no signature at all, so a self-consistent chain under some other root could have installed. The maker's root public key fingerprint (SHA-256 e111750275a39432b146733b396a80429a5a37bd6e7920dc6cccb08bd5b7ccea) is now pinned in the shipped code (fleet/fetch_install.py); any anchor bundle naming a different root is refused before anything installs; fleet update install runs the same signed-manifest verification as fetch-install before any update is staged or swapped; the caller-supplied trust-document options and override variables are test hooks honored only under MJF_UPDATE_TEST_HOOKS=1, which only the packaged test harness sets; and the install receipt names the pinned root fingerprint the chain verified against",
+      "Approvals recorded before 2.2.0 cannot authorize anything under this release: the email payload was not bound into approvals before this release, so a pre-2.2.0 approval fails its check with the named reason 'recorded before 2.2.0' and the owner approves again"
+    ]
+  },
     {
       "added": [
         "A retention store: the fleet now keeps the full text of every posting it reads, together with its rating, its eligibility verdict, and the reasons for that verdict, so a decision can be re-checked later instead of disappearing at the end of a scan",
@@ -398,6 +426,29 @@
     }
   ],
   "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (1,400+ employers, 19 board lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.",
+  "update": {
+    "version": "2.2.0",
+    "codename": "Pomegranate",
+    "released": "2026-12-11",
+    "package_url": "https://github.com/samuelankrah/my-job-fleet/releases/download/v2.2.0/job-fleet.zip",
+    "sha256": "e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d",
+    "size_bytes": 2021628,
+    "min_from_version": "2.0.0",
+    "notes": {
+      "summary": "Your fleet can now keep itself current, install from your delivery link, look at your best-fit employers first, and show you the postings that missed by one gate instead of dropping them silently.",
+      "itemized": [
+        "Your fleet can now update itself, with your approval: it checks the product record at most once a week, offers a newer version in your Fleet Report with the changes itemized, and installs only when you approve that update; your profile, history, and application records carry forward, and the previous version stays recoverable",
+        "New installs start from your purchase delivery link: the fleet fetches the package itself and verifies it against the maker's signed release manifest before unpacking; the zip file remains available as the fallback, under the same verification",
+        "Email-a-posting destinations are checked against the employer before anything can be approved to them: an address on the employer's own domain approves normally, any other address is flagged and can be approved only one at a time, and lookalike addresses, throwaway mail domains, addresses that cannot receive mail, and domains registered in the last 30 days are blocked outright",
+        "Your best-fit employers are read first each cycle: a short target list (up to 25 employers) ranked from evidence your fleet already holds, each with a plain line saying why it is on the list; you can add, remove, and reorder targets, and the full sweep still runs behind it",
+        "Near misses are visible: a posting that fails exactly one of your gates appears in its own Fleet Report section, 'Near misses (not matches),' with the gap stated; near misses are never counted as matches and can never be applied for",
+        "A posting whose description changed in the same second it was re-read can no longer slip past an approval, and approval errors are named refusals in plain words instead of raw error traces"
+      ],
+      "general": [
+        "Security patches"
+      ]
+    }
+  },
   "signing": {
     "scheme": "ML-DSA (FIPS 204), post-quantum. The package is signed; the signature chain below lets anyone verify that this exact zip is the maker's release.",
     "root": {
@@ -412,11 +463,11 @@
       "certificate_expires": "2027-06-05T00:32:07Z"
     },
     "release_manifest": {
-      "package_sha256": "e9018ef61e429cdade249853c732ffc6caa51ec0bbb9b886d13a86822dd9a681",
-      "manifest_sha256": "b4b4f63f939785706d372169c932e5b975b75843f0f858a2adff4a4cca833eac",
-      "sequence": 1,
-      "issued": "2026-12-07T00:34:11Z",
-      "expires": "2027-03-07T00:34:11Z"
+      "package_sha256": "e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d",
+      "manifest_sha256": "ba8bf5f63c8c277a3259b77c57d851e68ab0b15459428db44860fef3485e1087",
+      "sequence": 2,
+      "issued": "2026-12-11T16:11:27Z",
+      "expires": "2027-03-11T16:11:27Z"
     },
     "how_to_check": "Hash the downloaded zip: it must equal the fingerprint in this record. Then check the signed release manifest that travels with the release: its ML-DSA-65 signature must verify over the package, the release key's certificate must verify against the root public key above, and the SHA-256 of that root public key must equal public_key_sha256."
   },
