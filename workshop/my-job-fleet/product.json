@@ -37,7 +37,7 @@
     "invite": "https://discord.gg/kPja9edjw7",
     "platform": "Discord",
     "server": "My Job Fleet",
-    "support_shape": "Peer-led and async by design, under a posted support charter; a weekly digest of snags and recurring questions goes to the maker and drives fixes and the public changelog."
+    "support_shape": "Support is by email only: write to support@myjobfleet.com and a person replies within 3 business days. The Discord server is retired and kept as an unmonitored, read-only archive; it is not a support channel. Product announcements are posted on Substack (samuelankrah.substack.com) and at myjobfleet.com."
   },
   "companion_evidence": {
     "fail_closed": "The companion never briefs from the shipped worked-example terms file. Until setup writes the owner's own terms and stamps the file, every companion entry point refuses to run and names the missing setup step.",

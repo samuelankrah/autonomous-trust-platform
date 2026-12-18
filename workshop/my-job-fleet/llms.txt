@@ -18,7 +18,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Purchase (Stripe, agent checkout: Link accepted; the confirmation page delivers the download link and install instructions): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
 - Purchase (Gumroad, human storefront: the purchase delivers a START-HERE document with the verified download link): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
-- Community: Discord server "My Job Fleet", https://discord.gg/kPja9edjw7 (free preview tier open to anyone; buyer tier for verified purchasers, peer-led support under a posted charter).
+- Community: the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: support@myjobfleet.com, with a reply within 3 business days. Product announcements are posted on Substack (samuelankrah.substack.com) and at myjobfleet.com.
 - LinkedIn: My Job Fleet page, https://www.linkedin.com/company/my-job-fleet/ (product presence and posts).
 - Artifact: job-fleet.zip, 1,974.2 KB, SHA-256 e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d
 - Signing: the release is signed with post-quantum ML-DSA keys (FIPS 204). The offline root key is ML-DSA-87; its public key's SHA-256 is e111750275a39432b146733b396a80429a5a37bd6e7920dc6cccb08bd5b7ccea, and the signed release manifest's SHA-256 is ba8bf5f63c8c277a3259b77c57d851e68ab0b15459428db44860fef3485e1087. The full root public key and the checking steps are in product.json (see signing), so the chain can be verified independently of the seller.

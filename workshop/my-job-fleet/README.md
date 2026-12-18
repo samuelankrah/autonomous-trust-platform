@@ -19,7 +19,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Purchase (Stripe, agent checkout): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
 - Purchase (Gumroad, human storefront): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
-- Community: Discord server "My Job Fleet", https://discord.gg/kPja9edjw7 (free preview tier open to anyone; buyer tier for verified purchasers, peer-led support under a posted charter).
+- Community: the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: support@myjobfleet.com, with a reply within 3 business days. Product announcements are posted on Substack (https://samuelankrah.substack.com) and at https://myjobfleet.com.
 - Artifact: job-fleet.zip, 1,974.2 KB, SHA-256 e8bdffd2a3fd6a84ea87c5f26b658720d8b11bc7c02f06dfa36f63c89071f31d
 - Coverage: 1,581 employers scanned at the source, and 424 more watched only by the Careers Monitor lane, across 19 board lanes, most lanes inside a 48-hour rotation and a few on weekly slots. Watched is not coverage: watched employers are counted separately and are never merged into the scanned total.
 
