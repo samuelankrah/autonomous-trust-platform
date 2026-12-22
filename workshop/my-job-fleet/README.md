@@ -16,7 +16,6 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Seller: Sam Ankrah, fleet owner
 - Price: $99 USD, one-time payment, no subscription. Every update is included and delivered through the register the buyer purchased from.
 - Refunds: No refunds; the purchase delivers the complete fleet, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored by Gumroad. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).
-- Purchase (Stripe, agent checkout): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
 - Purchase (Gumroad, human storefront): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 - Community: the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: support@myjobfleet.com, with a reply within 3 business days. Product announcements are posted on Substack (https://samuelankrah.substack.com) and at https://myjobfleet.com.
@@ -77,7 +76,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 - Employer: a unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,981 unique employers across the scanning lanes; this record states the shipped counts exactly (1,981 searched, 430 watched, 2,275 unique employers in all, across 2,125 boards on scanning lanes, drawn from 3,392 registry entries). Employers watched only through the Careers Monitor (294 of the 430 watched) are counted separately as watched, never merged into the searched number.
 - Board: one employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards. The package manifest counts 1,417 board entries.
-- Lane: one scanning pipeline (an engine, a registry, and the shared scoring gate), organized by platform or by watch type. The fleet has 19 lanes: 18 scanning lanes and the Careers Monitor watch lane.
+- Lane: one scanning pipeline: an engine, a registry, and the shared scoring gate, organized by platform (Workday, Greenhouse, and 16 more) or by watch type (Careers Monitor). The fleet has 33 lanes: 32 scanning lanes and the Careers Monitor watch lane.
 - Posting: one job listing observed on one board. The same role re-listed is a new posting observation; the companion groups observations by employer + title when it talks about roles.
 
 ## Data handling, in one paragraph
@@ -133,7 +132,6 @@ For 2.0.0, three independent artifact reviews were published as an assurance rep
 - Machine-readable record: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json
 - Proof pack: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.html
 - Proof record: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json
-- Purchase (Stripe, agent checkout): https://buy.stripe.com/bJe6oG1Yk8ua9Qp2Mp2wU00
 - Purchase (Gumroad, human storefront): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 
