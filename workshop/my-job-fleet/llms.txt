@@ -80,7 +80,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 ## Counting, defined
 
 - Employer: a unique company, counted once no matter how many boards or lanes watch it. The package manifest counts 1,981 unique employers across the scanning lanes; this record states the shipped counts exactly (1,981 searched, 430 watched, 2,275 unique employers in all, across 2,125 boards on scanning lanes, drawn from 3,392 registry entries). Employers watched only through the Careers Monitor (294 of the 430 watched) are counted separately as watched, never merged into the searched number.
-- Board: one employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards. The package manifest counts 1,724 board entries.
+- Board: one employer's careers board on one platform, as entered in one lane's registry. One employer can account for several boards. The package manifest counts 2,125 board entries.
 - Lane: one scanning pipeline: an engine, a registry, and the shared scoring gate, organized by platform (Workday, Greenhouse, and 16 more) or by watch type (Careers Monitor). The fleet has 33 lanes: 32 scanning lanes and the Careers Monitor watch lane.
 - Posting: one job listing observed on one board. The same role re-listed is a new posting observation; the companion groups observations by employer + title when it talks about roles.
 
