@@ -15,7 +15,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Product: My Job Fleet (US Only), version 2.2.3 "Pomegranate", released 2026-12-24
 - Seller: Sam Ankrah, fleet owner
 - Price: $99 USD, one-time payment, no subscription. Every update is included and delivered through the register the buyer purchased from.
-- Refunds: The purchase delivers the complete fleet at checkout, so the sale is final. Two cases are always refunded: a purchase we cannot deliver, and the fleet itself materially failing to do what we said it would, if we cannot fix it within 14 days of your report. Your report must reach us within 30 days of purchase. Refunds required by the payment platform (fraud, a duplicate purchase) or by law are also honored.
+- Refunds: The purchase delivers the complete fleet at checkout, so the sale is final and no refunds are offered. Two exceptions: a purchase we cannot deliver is refunded, and refunds required by the payment platform (fraud, a duplicate purchase) or by law are honored.
 - Purchase (Gumroad, human storefront): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
 - Community: the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: support@myjobfleet.com, with a reply within 3 business days. Product announcements are posted on Substack (samuelankrah.substack.com). myjobfleet.com is the product's home page and links to them.
