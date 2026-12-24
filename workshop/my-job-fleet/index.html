@@ -26,16 +26,16 @@
 </script>
 <style>
   body { font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; margin: 0; line-height: 1.6; }
-  .bar { height: 14px; background: #FF90E8; }
+  .bar { height: 14px; background: #7684FD; }
   main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
   h1 { font-size: 2.6rem; margin: 0.5rem 0 0.25rem; letter-spacing: -0.01em; }
   .sub { color: #555; font-size: 1.25rem; margin: 0 0 1rem; }
-  .badge { display: inline-block; background: #FF90E8; color: #111; font-weight: bold; letter-spacing: 0.14em; padding: 0.35rem 1.1rem; border-radius: 999px; font-size: 0.95rem; }
-  .rule { width: 180px; height: 7px; background: #FF90E8; margin: 1.6rem 0; }
+  .badge { display: inline-block; background: #7684FD; color: #111; font-weight: bold; letter-spacing: 0.14em; padding: 0.35rem 1.1rem; border-radius: 999px; font-size: 0.95rem; }
+  .rule { width: 180px; height: 7px; background: #7684FD; margin: 1.6rem 0; }
   h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
   ul { margin: 0.25rem 0 0.5rem; padding-left: 1.2rem; }
   li { margin: 0.3rem 0; }
-  .notice { border: 2px solid #111; background: #FFF3D6; padding: 0.9rem 1.2rem; border-radius: 8px; margin: 1.4rem 0; }
+  .notice { border: 2px solid #111; background: #EEF1FF; padding: 0.9rem 1.2rem; border-radius: 8px; margin: 1.4rem 0; }
   .notice p { margin: 0; }
   .buy { display: inline-block; margin-top: 1rem; background: #111; color: #fff; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; font-weight: bold; }
   code { background: #f3f3f3; padding: 0.1rem 0.35rem; border-radius: 4px; }
@@ -99,8 +99,7 @@
 
   <h2>How purchase and install work</h2>
   <ul>
-    <li>Buy on Gumroad (the seller's register): the owner receives job-fleet.zip at purchase.</li>
-    <li>Or buy on Stripe (checkout under My Job Fleet): the confirmation page delivers the download link and install instructions immediately after purchase.</li>
+    <li>Buy on Gumroad (the seller's register, the only checkout): Gumroad delivers a START-HERE document carrying the download link.</li>
     <li>Verify the zip against the SHA-256 fingerprint above before installing.</li>
     <li>Install: paste your purchase delivery link in a chat with your assistant and send <code>Install and set up my job fleet from this delivery link.</code> Your assistant fetches the package and verifies it against the maker's signed release manifest before installing. Setup runs in 3 steps; the first Fleet Report lands in the same sitting.</li>
     <li>First sweep: <code>run my first fleet sweep</code>. Updates: from 2.2.0 the fleet checks this record at most once a week and offers updates in your Fleet Report, installed only with your approval. One exception, stated plainly: moving from a 1.0.x install to 2.0.x is a fresh install; a 1.0.x state store does not migrate.</li>
