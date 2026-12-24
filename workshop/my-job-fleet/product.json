@@ -176,7 +176,7 @@
   "price": {
     "amount": 99,
     "currency": "USD",
-    "refunds": "No refunds; the purchase delivers the complete fleet, so the sale is final. Platform exceptions (fraud, duplicate purchase) and statutory withdrawal rights (EU 14 days, Brazil 7 days) are honored. Two cases are always refunded by us: a purchase we cannot deliver, and a product that materially fails as represented and that we cannot cure within 14 days of your report (the report must reach us within 30 days of purchase).",
+    "refunds": "The purchase delivers the complete fleet at checkout, so the sale is final. Two cases are always refunded: a purchase we cannot deliver, and a product that materially fails to do what we said it would and that we cannot fix within 14 days of your report. Your report must reach us within 30 days of purchase. Refunds required by the payment platform (fraud, a duplicate purchase) and by law (withdrawal rights of 14 days in the EU and 7 days in Brazil) are also honored.",
     "type": "one-time payment, no subscription",
     "updates": "Every update is included in the purchase price. From 2.2.0 the fleet checks this record at most once a week; when a newer version exists, the Fleet Report offers it, the package is downloaded and verified against this record's fingerprint and the maker's signed release manifest, and it installs only with the owner's approval. Installing one carries the owner's profile and records forward. Release notes are posted publicly on Substack (samuelankrah.substack.com), no account needed. Announcements are posted on Substack (samuelankrah.substack.com); myjobfleet.com is the product's home page and links to them; no community membership is required to stay current."
   },
