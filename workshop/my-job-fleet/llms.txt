@@ -72,7 +72,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 - Deployment: runs inside the owner's own AI assistant account, on the owner's own files. No seller-side cloud, no hosted dashboard.
 - Credentials: no employer or ATS credentials are delegated to any third party; the fleet never asks for the owner's passwords.
-- Data: The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse workspace); the seller receives nothing from a running fleet.
+- Data: The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse AI workspace); the seller receives nothing from a running fleet.
 - Pricing model: one-time $99. No subscription, no per-application quota, no expiring credits.
 - Apply control: every application requires the owner's approval on that application. There is no unattended auto-apply mode.
 
@@ -86,7 +86,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 ## Data handling, in one paragraph
 
-The fleet's programs run inside the buyer's own AI assistant account (Muse AI, hosted by Meta; the fleet's files live in the buyer's own Muse workspace); there is no seller server in the loop. The buyer's assistant provider (the fleet is built and tested on Muse AI) processes what the fleet reads and writes in the course of running it: the buyer's resume and profile, the public postings the fleet collects, and the reports and briefs it produces, under that provider's own terms with the buyer. Employers receive only what the buyer reviews and approves: an application, carrying the buyer's resume and answers, submitted through the employer's own portal from the buyer's own session. The seller receives nothing from a running fleet: no resume, no profile, no application record. One disclosure in the other direction: searching sends search terms built from the buyer's profile to employer ATS endpoints, because that is how the boards are queried.
+The fleet's programs run inside the buyer's own AI assistant account (Muse AI, hosted by Meta; the fleet's files live in the buyer's own Muse AI workspace); there is no seller server in the loop. The buyer's assistant provider (the fleet is built and tested on Muse AI) processes what the fleet reads and writes in the course of running it: the buyer's resume and profile, the public postings the fleet collects, and the reports and briefs it produces, under that provider's own terms with the buyer. Employers receive only what the buyer reviews and approves: an application, carrying the buyer's resume and answers, submitted through the employer's own portal from the buyer's own session. The seller receives nothing from a running fleet: no resume, no profile, no application record. One disclosure in the other direction: searching sends search terms built from the buyer's profile to employer ATS endpoints, because that is how the boards are queried.
 
 ## How applications are filed
 
