@@ -17,7 +17,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Promise: The fleet does the reading. You decide what is worth your time. Nothing applies without your approval.
 - Purchase (Gumroad, human storefront: the purchase delivers a START-HERE document with the verified download link): https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
-- Community: the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: support@myjobfleet.com, with a reply within 3 business days. Product announcements are posted on Substack (samuelankrah.substack.com) and at myjobfleet.com.
+- Community: the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: support@myjobfleet.com, with a reply within 3 business days. Product announcements are posted on Substack (samuelankrah.substack.com). myjobfleet.com is the product's home page and links to them.
 - LinkedIn: My Job Fleet page, https://www.linkedin.com/company/my-job-fleet/ (product presence and posts).
 - Deployment guide (owner-held home, service gateway, staged file handling): https://github.com/samuelankrah/my-job-fleet/releases/download/v2.2.3/DEPLOYMENT-OWNER-HELD-HOME.md — the tested and cleared deployment configuration for the owner-signed approval controls.
 - Artifact: job-fleet.zip, 2,230.5 KB, SHA-256 b2bfa8807625e68d493ecf85d119c0c461ec05e22d3bec82e7268343bb1a6ffe
