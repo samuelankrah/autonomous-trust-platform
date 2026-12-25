@@ -4,7 +4,7 @@
     "accounts": "Portal accounts are the owner's own, created in the owner's name with the owner's email when a portal requires one (Workday: one separate account per employer tenant). The fleet never asks for or types the owner's passwords; the owner signs in. Emailed verification links are tapped by the owner; one-time sign-in codes are completed with the owner in the session.",
     "full_matrix": "core/APPLICATION_MECHANICS.md inside the package",
     "manual_handoffs": "The classic iCIMS portal (walled against automated reading) and Careers Monitor finds (a watch lane; it never submits) are manual handoffs: the fleet surfaces the role with its evidence and the prepared answers, and the owner files by hand. A bot wall or slider gets at most two attempts, then the application parks in the snag queue for the owner.",
-    "rule": "There is no auto-submit on any platform. The assistant prepares the complete application; the owner reviews the exact resume file and every answer, word for word; submission happens only on the owner's approval of that specific application, inside the owner's own signed-in browser session."
+    "rule": "There is no auto-submit on any platform. The assistant prepares the complete application; submission happens only on the owner's approval, inside the owner's own signed-in browser session: approval of that specific application (the default, where the owner reviews the exact resume file and every answer, word for word), or a filing under the owner's signed standing approval whose signed gates the application has cleared."
   },
   "artifact": {
     "filename": "job-fleet.zip",
