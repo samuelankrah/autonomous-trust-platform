@@ -154,7 +154,7 @@
     "transport": "Streamable HTTP (MCP)"
   },
   "model": {
-    "apply_control": "Every application requires the owner's approval: approval on that specific application, or a filing under the owner's signed standing approval within the gates and term that signature sets. There is no unattended auto-apply mode.",
+    "apply_control": "Every application requires the owner's approval: approval on that specific application, or a filing under the owner's signed standing approval within the gates and term that signature sets. There is no mode in which the fleet files without the owner's approval.",
     "credentials": "No employer or ATS credentials are delegated to any third party. The fleet never asks for the owner's passwords.",
     "data": "The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse AI workspace); the owner's assistant provider processes what the fleet reads and writes, and employers receive only the applications the owner has approved, individually or under a signed standing approval. The seller receives nothing from a running fleet.",
     "deployment": "Runs inside the owner's own AI assistant account, on the owner's own files in their Muse AI workspace. Muse AI itself is hosted by Meta; there is no seller-side cloud and no hosted dashboard.",

@@ -69,7 +69,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Credentials: no employer or ATS credentials are delegated to any third party; the fleet never asks for the owner's passwords.
 - Data: The fleet runs inside the owner's own assistant account (Muse AI, hosted by Meta; its files live in the owner's own Muse AI workspace); the seller receives nothing from a running fleet.
 - Pricing model: one-time $99. No subscription, no per-application quota, no expiring credits.
-- Apply control: every application requires the owner's approval on that application. There is no unattended auto-apply mode.
+- Apply control: every application requires the owner's approval on that application. There is no mode in which the fleet files without the owner's approval.
 
 
 ## Counting, defined
