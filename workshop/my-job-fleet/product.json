@@ -80,7 +80,7 @@
     }
   },
   "coverage": {
-    "employers": "2,022",
+    "employers": "2,004",
     "lanes": 34,
     "platforms_named": [
       "Workday",
@@ -509,7 +509,7 @@
       "version": "1.0.0"
     }
   ],
-  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (2,022 employers searched and 430 watched, 34 lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application or under the owner's signed standing approval within its gates and term. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.",
+  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. On a rotation where most lanes run inside 48 hours and a few run on weekly slots, it reads live postings on employers' own career pages (2,004 employers searched (1,995 of them in the United States) and 430 watched, 34 lanes including Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application or under the owner's signed standing approval within its gates and term. A companion layer reads the owner's resume and the roles they have already applied to against the postings the fleet has collected, and writes plain-language briefs: interjections about the owner's own search, signals (roles open for months; roles that disappeared and came back), and horizon notes on roles forming before they have a settled name.",
   "update": {
     "version": "2.3.0",
     "codename": "Pomegranate",
