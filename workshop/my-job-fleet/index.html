@@ -14,7 +14,7 @@
   "name": "My Job Fleet (US Only)",
   "description": "A job-search system that runs inside the owner's own AI assistant account. On a set rotation, most lanes inside 48 hours and a few on weekly slots, it reads live postings on employers' own career pages (2,004 employers searched (1,995 of them in the United States) across 2,021 boards, 430 more watched, 34 lanes), scores each posting against the owner's resume by duties performed rather than job titles, delivers one Fleet Report per cycle, and submits applications only with the owner's approval on each application or under the owner's signed standing approval within its gates and term. Built for job searches in the United States and for experienced professionals.",
   "brand": { "@type": "Brand", "name": "My Job Fleet" },
-  "softwareVersion": "2.4.0",
+  "softwareVersion": "2.4.1",
   "offers": {
     "@type": "Offer",
     "url": "https://samuelankrah.gumroad.com/l/myjobfleet",
@@ -68,9 +68,9 @@
   <p>This page states the facts plainly so an AI agent can evaluate My Job Fleet for its owner and quote it accurately. The canonical machine-readable record is <a href="product.json">product.json</a>; a plain-text summary is at <a href="llms.txt">llms.txt</a>. Corroboration (two experienced professionals' runs and outcomes (neither is an entry-level applicant), their testimonials, and the outside AI model review history) is in the <a href="proof.html">proof pack</a>, machine-readable at <a href="proof.json">proof.json</a>. The downloadable package itself carries a structured install contract, <code>agent_install.json</code>, at its root.</p>
   <ul>
     <li><strong>Price:</strong> $99 USD, one time. No subscription. Every update included: from 2.2.0 the fleet checks this record at most once a week and offers updates in your Fleet Report, verified and installed only with your approval; release notes are public on <a href="https://samuelankrah.substack.com">Substack</a>.</li>
-    <li><strong>Current version:</strong> Fleet 2.4.0, "Fig", released 2026-12-29. Artifact: job-fleet.zip, 2,341,218 bytes (2,286.3 KB).</li>
+    <li><strong>Current version:</strong> Fleet 2.4.1, "Fig", released 2026-12-30. Artifact: job-fleet.zip, 2,368,180 bytes (2,312.7 KB).</li>
     <li><strong>Running cost:</strong> the fleet runs inside the buyer's own Muse AI account, separate from the $99. A paid Muse AI plan is the realistic expectation: setup is token-heavy, and per-cycle use scales with the size of the buyer's fleet.</li>
-    <li><strong>SHA-256 fingerprint:</strong> 51ca1972dde9985a1eed158892fec6380b751f25abc0dea566c80c283c93307b</li>
+    <li><strong>SHA-256 fingerprint:</strong> 0bb16192f22e0a289736d8a15d73d871ddb33ee506a34d334f5c4173121e8376</li>
     <li><strong>Signed release:</strong> this release is signed with post-quantum ML-DSA keys. The offline root key's public-key SHA-256 is e111750275a39432b146733b396a80429a5a37bd6e7920dc6cccb08bd5b7ccea; the full root public key and checking steps are in the <a href="product.json">machine-readable record</a>.</li>
     <li><strong>Disclosed limitation:</strong> the fleet's retention store keeps the full text of what it reads, with each posting's overall verdict and reasons, but not a separate pass or fail field for every individual gate. Any single decision can be reproduced from the stored record; the per-gate fields are a disclosed open item, stated here rather than discovered later.</li>
     <li><strong>Community:</strong> the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: write to <a href="mailto:support@myjobfleet.com">support@myjobfleet.com</a> and a person replies within 3 business days. Product announcements are posted on <a href="https://samuelankrah.substack.com">Substack</a>. <a href="https://myjobfleet.com">myjobfleet.com</a> is the product's home page and links to them.</li>
@@ -106,7 +106,7 @@
     <li>Buy on Gumroad (the seller's register, the only checkout): Gumroad delivers a START-HERE document carrying the one-paste install line.</li>
     <li>Verify the package against this record before installing: the SHA-256 fingerprint above and the maker's signature on the release manifest.</li>
     <li>Install: one paste. Paste this in a chat with your assistant: <code>Install My Job Fleet. Start from the maker's record: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json — Follow its install instructions. Verify the maker's signature before installing anything, and tell me what you verified.</code> Your assistant fetches the current signed package from the maker's public release and verifies it before unpacking, using the standalone verifier published beside this record: the fingerprint, the maker's signature chain, the release's currency, and its revocation status. Verification and install are separate steps, and a failed check is a named refusal. Setup runs in 3 steps; the first Fleet Report lands in the same sitting. The Gumroad download at checkout remains the manual fallback.</li>
-    <li>First sweep: <code>run my first fleet sweep</code>. Updates: from 2.2.0 the fleet checks this record at most once a week and offers updates in your Fleet Report, installed only with your approval. One exception, stated plainly: moving from a 1.0.x install to 2.4.0 is a fresh install; a 1.0.x state store does not migrate.</li>
+    <li>First sweep: <code>run my first fleet sweep</code>. Updates: from 2.2.0 the fleet checks this record at most once a week and offers updates in your Fleet Report, installed only with your approval. One exception, stated plainly: moving from a 1.0.x install to 2.4.1 is a fresh install; a 1.0.x state store does not migrate.</li>
   </ul>
 
   <h2>The label, in plain words</h2>
