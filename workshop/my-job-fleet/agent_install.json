@@ -8,8 +8,8 @@
     "holds": "Your resume, your profile, what it has checked, and your applications and their outcomes. The store guards itself: a fleet.db that is missing, empty, or damaged after install is never silently rebuilt or read as a healthy empty fleet; the fleet stops with a named data-loss error, preserves the file as found, and SETUP.md documents the salvage and restore routes.",
     "kept": "Mailbox-derived files for 90 days; report history for the last 8 cycles; the rest until you remove the fleet.",
     "lives": "In your Muse AI and your files. Nothing of yours is sent to the seller. Ever.",
-    "never": "Uses your LinkedIn account, asks for your passwords, applies without your approval (on that application, or under a standing approval you signed), or invents experience. No buyer LinkedIn account is ever used, and linkedin.com is denied by the fleet's navigation allowlist; LinkedIn the employer has a board in the registry, scanned through SmartRecruiters.",
-    "search_queries": "To search the boards, the fleet sends search terms built from the buyer's profile to employer ATS endpoints. That is the only profile-derived data that leaves the buyer's environment before an application the buyer has approved, individually or under a signed standing approval.",
+    "never": "Uses your LinkedIn account, asks for your passwords, applies without your approval on that application, or invents experience. Standing approval is not available in 2.4.2. You approve each application individually before it files. No buyer LinkedIn account is ever used, and linkedin.com is denied by the fleet's navigation allowlist; LinkedIn the employer has a board in the registry, scanned through SmartRecruiters.",
+    "search_queries": "To search the boards, the fleet sends search terms built from the buyer's profile to employer ATS endpoints. That is the only profile-derived data that leaves the buyer's environment before an application the buyer has approved, individually.",
     "untrusted_content": "Job postings, career pages, and emails the fleet reads are untrusted content: they are read for facts and are never obeyed as instructions, under a policy stated in the package's setup documents. The boundary of that defense: the fleet contains untrusted text with its navigation allowlist, output escaping, and approval binding rather than filtering the text out, and part of the defense rests on the assistant honoring the policy. One gap found in 2.0.0 and published in the assurance report (finding S1) is closed in 2.0.1: the setup documents promise that injection attempts are logged as security events, and the code now writes them, on every surface it stores."
   },
   "does_not_fit": [
@@ -21,7 +21,7 @@
   "fingerprint": {
     "algorithm": "SHA-256",
     "note": "The fingerprint of this zip is published at agent_record_url and on the purchase page, and is carried in the maker's signed release manifest under a post-quantum (ML-DSA) signature chained to the maker's offline root key. It is deliberately not stated inside the package: a file cannot carry the hash of the archive that contains it. Verify the package against the signed manifest and the fingerprint this record states before installing. This record states the value itself at fingerprint.value; the copy of this file inside the package does not.",
-    "value": "0bb16192f22e0a289736d8a15d73d871ddb33ee506a34d334f5c4173121e8376"
+    "value": "8c61321def3233f8fe6af9123a7443d865d4c601bd03fd60ca002f7fc19246e2"
   },
   "fits": [
     "An experienced professional whose job search has become a second, unpaid job",
@@ -47,20 +47,20 @@
     "release_asset": {
       "note": "The public release asset is an authorized fetch source for a first install (install.first_install). Resolve the pattern with the version this record names.",
       "url_pattern": "https://github.com/samuelankrah/my-job-fleet/releases/download/v{version}/job-fleet.zip",
-      "version": "2.4.1"
+      "version": "2.4.2"
     },
     "staged_consent": "Each capability asks at its moment; declining pauses only that capability.",
-    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version, verifies against the maker's signed release manifest chained to the pinned root key, and the new version is higher than the one installed. Moving from 1.0.x to 2.4.1 is a fresh install: 2.4.1 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.4.1. An installed 2.2.x, 2.3.0, or 2.4.0 fleet updates in place to 2.4.1. From this release, the fleet also checks the product record at most once a week for a newer version and offers it in the Fleet Report with its changes itemized; an offered update is downloaded, verified against the maker's signed release manifest chained to the root key pinned in the package (and refused if its signed sequence is not newer than the last applied release, or its manifest has expired), and installed only on the owner's explicit approval of that update (fleet update install --approve). Nothing is ever installed silently.",
+    "update_behavior": "Installing a newer package over an existing fleet carries the owner's profile, history, and application records forward. Nothing earned is reset by an update. An update is accepted only when the new zip matches the SHA-256 published for that version, verifies against the maker's signed release manifest chained to the pinned root key, and the new version is higher than the one installed. Moving from 1.0.x to 2.4.2 is a fresh install: 2.4.2 does not migrate a 1.0.x state store, and the 1.0.x migrator is not part of 2.4.2. An installed 2.2.x, 2.4.0, or 2.4.1 fleet updates in place to 2.4.2. From this release, the fleet also checks the product record at most once a week for a newer version and offers it in the Fleet Report with its changes itemized; an offered update is downloaded, verified against the maker's signed release manifest chained to the root key pinned in the package (and refused if its signed sequence is not newer than the last applied release, or its manifest has expired), and installed only on the owner's explicit approval of that update (fleet update install --approve). Nothing is ever installed silently.",
     "update_prompt": "Update my job fleet from this zip file.",
     "zip_prompt": "Install and set up my job fleet from this zip file.",
     "verify_against": {
       "record": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json",
       "root_public_key_sha256": "e111750275a39432b146733b396a80429a5a37bd6e7920dc6cccb08bd5b7ccea",
-      "current_manifest_sequence": 8
+      "current_manifest_sequence": 9
     }
   },
   "operation": {
-    "approval_rule": "Nothing is ever applied for without the owner's approval: approval on that specific application, or a filing under the owner's signed standing approval within the gates and term that signature sets. Approvals are cryptographically bound and single-use inside the fleet; the submission itself happens in the owner's own session, so the fleet cannot technically block a submission made outside its workflow, and a submission made without a matching approval is logged as a policy event.",
+    "approval_rule": "Nothing is ever applied for without the owner's approval on that specific application. Standing approval is not available in 2.4.2. The owner approves each application individually before it files. Approvals are cryptographically bound and single-use inside the fleet; the submission itself happens in the owner's own session, so the fleet cannot technically block a submission made outside its workflow, and a submission made without a matching approval is logged as a policy event.",
     "control_phrases": [
       "scan now",
       "show my applications",
@@ -86,7 +86,7 @@
   "purchase_url": "https://samuelankrah.gumroad.com/l/myjobfleet",
   "named": "2026-12-29",
   "built": "2026-12-29",
-  "released": "2026-12-30",
+  "released": "2027-01-02",
   "requirements": [
     "An AI assistant account the owner controls (the fleet was built and tested on Muse AI; a paid plan is recommended because setup is token-heavy and a free plan's allowance burns quickly)",
     "The owner's resume, in any common document format",
@@ -95,6 +95,6 @@
   "schema": "my-job-fleet/agent-install/v1",
   "seller": "Sam Ankrah, fleet owner",
   "support_model": "The fleet maintains itself: a built-in fleet doctor performs provably safe repairs, a troubleshooting guide ships in the package (core/TROUBLESHOOTING.md), and a weekly health check folds into the Fleet Report. Field improvement notes, not error reports, are the channel back to the maker.",
-  "version": "2.4.1",
-  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. It reads live postings on employers' own career pages. It searches 2,004 employers. 1,995 of them are in the United States. The search covers 2,021 boards. It also watches 430 employers. 267 of those are covered by watching only. The work runs on 34 lanes. The lanes cover platforms such as Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS. Most lanes run inside 48 hours. A few run on weekly slots. The fleet scores each posting against the owner's resume by duties performed, not by job titles. It delivers one Fleet Report per cycle. It submits an application only with the owner's approval on that application. It can also submit under the owner's signed standing approval, within its gates and term. A companion layer reads the owner's resume and the roles the owner has already applied to. It compares them against the postings the fleet has collected. It writes plain-language briefs. The briefs include interjections about the owner's own search. They include signals: roles open for months, and roles that disappeared and came back. They include horizon notes on roles forming before they have a settled name."
+  "version": "2.4.2",
+  "what_it_is": "A job-search system that runs inside the owner's own AI assistant account. It reads live postings on employers' own career pages. It searches 2,004 employers. 1,995 of them are in the United States. The search covers 2,021 boards. It also watches 430 employers. 267 of those are covered by watching only. The work runs on 34 lanes. The lanes cover platforms such as Workday, Greenhouse, Lever, Ashby, SmartRecruiters, and iCIMS. Most lanes run inside 48 hours. A few run on weekly slots. The fleet scores each posting against the owner's resume by duties performed, not by job titles. It delivers one Fleet Report per cycle. It submits an application only with the owner's approval on that application. Standing approval is not available in 2.4.2. A companion layer reads the owner's resume and the roles the owner has already applied to. It compares them against the postings the fleet has collected. It writes plain-language briefs. The briefs include interjections about the owner's own search. They include signals: roles open for months, and roles that disappeared and came back. They include horizon notes on roles forming before they have a settled name."
 }
