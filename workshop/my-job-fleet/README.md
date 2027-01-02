@@ -21,7 +21,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 - Community: the Discord server "My Job Fleet" is retired: it is kept as a closed, read-only archive, is no longer monitored, and its invite links are deleted. Support is by email only: support@myjobfleet.com, with a reply within 3 business days. Product announcements are posted on Substack (samuelankrah.substack.com). myjobfleet.com is the product's home page and links to them.
 - Deployment guide (owner-held home, service gateway, staged file handling): https://github.com/samuelankrah/my-job-fleet/releases/download/v2.3.0/DEPLOYMENT-OWNER-HELD-HOME.md — the tested and cleared deployment configuration for the owner-signed approval controls.
 - Artifact: job-fleet.zip, 2,265.4 KB, SHA-256 68832fd48e8926c7a8f0615c7a8f2b4b138ecc4b705c4f49d60fa84e7fde897d
-- Coverage: the fleet scans 2,004 employers at the source. 1,995 of them are in the United States. It watches 267 more employers through the Careers Monitor lane only. The work runs across 34 lanes. Most lanes run inside a 48-hour rotation. A few run on weekly slots. Watched is not coverage. Watched employers are counted separately. They are never merged into the scanned total.
+- Coverage: the fleet scans 2,004 employers at the source. 1,995 of them are in the United States. It watches 430 more employers. 267 of those are covered by the Careers Monitor lane only. The work runs across 34 lanes. Most lanes run inside a 48-hour rotation. A few run on weekly slots. Watched is not coverage. Watched employers are counted separately. They are never merged into the scanned total.
 
 ## Who it fits
 
