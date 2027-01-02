@@ -35,8 +35,16 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 ## Who it does not fit
 
 - Job searches outside the United States: the employer registries and board engines are US-based and filter out non-US postings
+- Anyone who cannot yet name the role they want: the fleet scores every posting against one clear target, so the target has to be settled first
 - First jobs, internships, and trainee roles: the scoring gate sets entry-level postings aside
+- Anyone whose resume does not yet document the duties they have performed: the fleet scores duties, not job titles
+- Anyone whose pay floor sits above what their target role pays: the fleet holds the floor the owner sets
+- Anyone who has not settled where in the US they will work, including remote or hybrid: the fleet scores every posting against that choice
 - Fields with only a handful of employers already visible on one job board
+- Anyone who wants as many applications as possible: the fleet files only strong matches, and some weeks it finds none
+- Anyone who wants fully automatic applying with no approval step: approval is the product
+- Anyone with no Muse AI account who wants none: the fleet runs inside the owner's own Muse AI account
+- Anyone expecting guaranteed interviews: employers decide who they interview
 - Anyone expecting a guaranteed job: no honest system can promise one
 
 ## Requirements
